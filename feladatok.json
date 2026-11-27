@@ -1,0 +1,253 @@
+[
+  {
+    "title": "A titkos szám",
+    "type": "number",
+    "question": "Egy kétjegyű szám számjegyeinek összege 11. A tízesek helyén álló számjegy 3-mal nagyobb az egyesek helyén állónál. Melyik ez a szám?",
+    "correct": 74,
+    "accepted": [
+      "74"
+    ],
+    "explanation": "A számjegyek: 7 és 4. Összegük 11, különbségük 3.",
+    "reward": "🦊"
+  },
+  {
+    "title": "Három egymást követő",
+    "type": "number",
+    "question": "Három egymást követő egész szám összege 72. Mi a középső szám?",
+    "correct": 24,
+    "explanation": "A három szám: 23, 24 és 25. A középső szám 24.",
+    "reward": "🐑"
+  },
+  {
+    "title": "A téglalap titka",
+    "type": "number",
+    "question": "Egy téglalap kerülete 34 cm. Az egyik oldala 5 cm. Mekkora a területe cm²-ben?",
+    "correct": 60,
+    "explanation": "A két különböző oldal összege 17 cm, ezért a másik oldal 12 cm. A terület 5 · 12 = 60 cm².",
+    "reward": "📐"
+  },
+  {
+    "title": "Prímszámvadászat",
+    "type": "choice",
+    "question": "Melyik a legkisebb 50-nél nagyobb prímszám?",
+    "options": {
+      "A": "51",
+      "B": "52",
+      "C": "53",
+      "D": "55",
+      "E": "57"
+    },
+    "correct": "C",
+    "explanation": "Az 53 prímszám, és ez az első prímszám 50 fölött.",
+    "reward": "⭐"
+  },
+  {
+    "title": "A zoknis fiók",
+    "type": "number",
+    "question": "Egy fiókban 5 piros, 6 kék és 4 zöld zokni van. Sötétben legalább hányat kell kihúzni, hogy biztosan legyen két azonos színű?",
+    "correct": 4,
+    "explanation": "Három zoknival még lehet mindhárom különböző színű. A negyedik biztosan párt alkot valamelyikkel.",
+    "reward": "🧦"
+  },
+  {
+    "title": "Szögfejtő",
+    "type": "number",
+    "question": "Egy háromszög két szöge 48° és 67°. Hány fokos a harmadik szög?",
+    "correct": 65,
+    "explanation": "A háromszög belső szögeinek összege 180°, ezért 180 − 48 − 67 = 65°.",
+    "reward": "📏"
+  },
+  {
+    "title": "A furcsa sorozat",
+    "type": "number",
+    "question": "Mi a következő szám? 2, 6, 12, 20, 30, …",
+    "correct": 42,
+    "explanation": "A tagok: 1·2, 2·3, 3·4, 4·5, 5·6, ezért a következő 6·7 = 42.",
+    "reward": "🧩"
+  },
+  {
+    "title": "Téli kockadobás",
+    "type": "choice",
+    "question": "Egy szabályos hatoldalú dobókockával dobunk. Mennyi a 4-nél nagyobb dobás valószínűsége?",
+    "options": {
+      "A": "1/6",
+      "B": "1/3",
+      "C": "1/2",
+      "D": "2/3",
+      "E": "5/6"
+    },
+    "correct": "B",
+    "explanation": "A kedvező dobások az 5 és a 6, tehát 2/6 = 1/3.",
+    "reward": "🎲"
+  },
+  {
+    "title": "Átlók találkozása",
+    "type": "number",
+    "question": "Hány átlója van egy hatszögnek?",
+    "correct": 9,
+    "explanation": "Az n oldalú sokszög átlóinak száma n(n−3)/2. Hatszögnél 6·3/2 = 9.",
+    "reward": "⬡"
+  },
+  {
+    "title": "Két kocka",
+    "type": "number",
+    "question": "Két szabályos dobókockával dobunk. Hányféle rendezett dobáspár összege lehet 7?",
+    "correct": 6,
+    "explanation": "A lehetőségek: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1). Összesen 6.",
+    "reward": "🎲"
+  },
+  {
+    "title": "Kerület és terület",
+    "type": "number",
+    "question": "Egy négyzet kerülete 36 cm. Mekkora a területe cm²-ben?",
+    "correct": 81,
+    "explanation": "Az oldal 36/4 = 9 cm, a terület 9·9 = 81 cm².",
+    "reward": "🟦"
+  },
+  {
+    "title": "Életkor-rejtvény",
+    "type": "choice",
+    "question": "Anna kétszer olyan idős, mint Béla. Kettejük életkorának összege 36 év. Hány éves Anna?",
+    "options": {
+      "A": "12",
+      "B": "16",
+      "C": "18",
+      "D": "24",
+      "E": "28"
+    },
+    "correct": "D",
+    "explanation": "Ha Béla 12 éves, Anna 24 éves, és az összegük 36.",
+    "reward": "🕰️"
+  },
+  {
+    "title": "Kézfogások",
+    "type": "number",
+    "question": "Öt barát mindenki mindenkivel pontosan egyszer kezet fog. Hány kézfogás történik?",
+    "correct": 10,
+    "explanation": "Minden kézfogás egy párhoz tartozik: 5·4/2 = 10 pár.",
+    "reward": "🤝"
+  },
+  {
+    "title": "Törtek a pizzán",
+    "type": "choice",
+    "question": "Egy pizza 1/4 részét megeszik, majd a megmaradt rész 1/3-át. A pizza mekkora része marad meg?",
+    "options": {
+      "A": "1/4",
+      "B": "1/2",
+      "C": "5/12",
+      "D": "2/3",
+      "E": "3/4"
+    },
+    "correct": "B",
+    "explanation": "Először 3/4 marad. Ennek 1/3-a 1/4, tehát 3/4 − 1/4 = 1/2 pizza marad.",
+    "reward": "🍕"
+  },
+  {
+    "title": "Melyik a nagyobb?",
+    "type": "choice",
+    "question": "Melyik tört nagyobb: 3/4 vagy 5/8?",
+    "options": {
+      "A": "3/4",
+      "B": "5/8",
+      "C": "Egyenlők",
+      "D": "Nem összehasonlíthatók",
+      "E": "Mindkettő 1-nél nagyobb"
+    },
+    "correct": "A",
+    "explanation": "3/4 = 6/8, ami nagyobb, mint 5/8.",
+    "reward": "⚖️"
+  },
+  {
+    "title": "Téglatest",
+    "type": "number",
+    "question": "Egy téglatest élei 2 cm, 3 cm és 5 cm hosszúak. Mennyi a térfogata cm³-ben?",
+    "correct": 30,
+    "explanation": "A térfogat: 2·3·5 = 30 cm³.",
+    "reward": "📦"
+  },
+  {
+    "title": "Oszthatósági próba",
+    "type": "choice",
+    "question": "Melyik szám osztható egyszerre 3-mal és 5-tel?",
+    "options": {
+      "A": "142",
+      "B": "155",
+      "C": "164",
+      "D": "135",
+      "E": "152"
+    },
+    "correct": "D",
+    "explanation": "A 135 végződése 5, ezért osztható 5-tel; számjegyeinek összege 9, ezért 3-mal is osztható.",
+    "reward": "🔢"
+  },
+  {
+    "title": "A futóverseny",
+    "type": "choice",
+    "question": "Egy versenyen megelőzöd a második helyezettet. Hányadik helyre kerülsz?",
+    "options": {
+      "A": "Első",
+      "B": "Második",
+      "C": "Harmadik",
+      "D": "Negyedik",
+      "E": "Nem dönthető el"
+    },
+    "correct": "B",
+    "explanation": "A második helyezett helyére kerülsz, tehát második leszel.",
+    "reward": "🏃"
+  },
+  {
+    "title": "Számolj vissza!",
+    "type": "number",
+    "question": "Egy számot megszorzunk 3-mal, majd hozzáadunk 7-et. Az eredmény 40. Mi volt a szám?",
+    "correct": 11,
+    "explanation": "3x + 7 = 40, tehát 3x = 33 és x = 11.",
+    "reward": "🧮"
+  },
+  {
+    "title": "Karácsonyi sorrend",
+    "type": "number",
+    "question": "Hány különböző sorrendben állhat sorba 4 különböző dísz egy polcon?",
+    "correct": 24,
+    "explanation": "4! = 4·3·2·1 = 24.",
+    "reward": "🎁"
+  },
+  {
+    "title": "A kör titka",
+    "type": "choice",
+    "question": "Egy kör sugara 4 cm. Mekkora a kerülete π segítségével?",
+    "options": {
+      "A": "4π cm",
+      "B": "6π cm",
+      "C": "8π cm",
+      "D": "12π cm",
+      "E": "16π cm"
+    },
+    "correct": "C",
+    "explanation": "A kör kerülete 2πr = 2π·4 = 8π cm.",
+    "reward": "⭕"
+  },
+  {
+    "title": "Számjegyek összege",
+    "type": "number",
+    "question": "Mennyi az 1-től 20-ig terjedő egész számok számjegyeinek összege?",
+    "correct": 102,
+    "explanation": "Az 1–9 összege 45, a 10–19 számjegyeinek összege 1+2+…+9+10 = 55, a 20-é 2. Összesen 102.",
+    "reward": "🔟"
+  },
+  {
+    "title": "Hiányzó művelet",
+    "type": "number",
+    "question": "Számítsd ki: 8 + 4 − 2. Mi az eredmény?",
+    "correct": 10,
+    "explanation": "8 + 4 − 2 = 10.",
+    "reward": "✏️"
+  },
+  {
+    "title": "Karácsonyi kihívás",
+    "type": "number",
+    "question": "Egy dobozban 3 piros és 2 arany dísz van. Hányféleképpen választhatsz ki 1 piros és 1 arany díszt?",
+    "correct": 6,
+    "explanation": "A 3 piros dísz bármelyikéhez 2 arany díszt választhatunk: 3·2 = 6.",
+    "reward": "🎄"
+  }
+]
