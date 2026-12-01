@@ -1,22 +1,29 @@
 [
   {
-    "title": "A titkos szám",
-    "type": "number",
-    "question": "Egy kétjegyű szám számjegyeinek összege 11. A tízesek helyén álló számjegy 3-mal nagyobb az egyesek helyén állónál. Melyik ez a szám?",
-    "correct": 74,
-    "accepted": [
-      "74"
-    ],
-    "explanation": "A számjegyek: 7 és 4. Összegük 11, különbségük 3.",
-    "reward": "🦊"
+    "title": "Az ötfejű sárkány",
+    "type": "choice",
+    "question": "Az ötfejű sárkány öt feje egymás után mondott egy-egy állítást az alábbi sorrendben:\n\n1. fej: Minden utánam szóló fej igazat mond.\n2. fej: Egyik utánam szóló fej sem mond igazat.\n3. fej: Valamelyik utánam szóló fej igazat mond.\n4. fej: Minden előttem szólt fej igazat mondott.\n5. fej: Egyik előttem szólt fej sem mondott igazat.\n\nAz elhangzott állítások közül pontosan egy igaz. Melyik fej mondott igazat?",
+    "options": {
+      "A": "Az 1. fej",
+      "B": "A 2. fej",
+      "C": "A 3. fej",
+      "D": "A 4. fej",
+      "E": "Az 5. fej"
+    },
+    "correct": "B",
+    "explanation": "Pontosan egy állítás igaz. Az 1. fej állítása nem lehet igaz, mert akkor a 2–5. fejek állításai közül is több igaz lenne. A 3. fej állítása sem lehet igaz, mert akkor a 4. vagy az 5. fej állításának is igaznak kellene lennie. A 4. fej állítása sem lehet igaz, mert azt állítja, hogy az előtte szóló négy fej mind igazat mondott. Az 5. fej állítása sem lehet igaz: ha az előtte szóló fejek közül egyik sem mondott volna igazat, akkor a 3. fej állítása is igaz lenne. Így az egyetlen igaz állítás a 2. fejé: a 3., 4. és 5. fej valóban nem mond igazat.",
+    "reward": "🐉"
   },
   {
-    "title": "Három egymást követő",
+    "title": "A robot titkos kódja",
     "type": "number",
-    "question": "Három egymást követő egész szám összege 72. Mi a középső szám?",
-    "correct": 24,
-    "explanation": "A három szám: 23, 24 és 25. A középső szám 24.",
-    "reward": "🐑"
+    "question": "A robotom indításához egy négyjegyű szám a kód, melyet a gépem minden nap változtat.\n\nBetáplálok négyjegyű számokat. Ha a számjegyet a megfelelő helyi értéken eltaláltam, a robot azt mondja: BIP.\n\nHa egy számjegyet eltaláltam, de nem a megfelelő a helyi értéken, a robot azt mondja: BAP.\n\n(Először mindig a BIP-eket mondja, utána a BAP-okat). Az ábrán látható, hogy néhány próbálkozásra ma mit mondott a robotom. Melyik négyjegyű szám ma az indítás kódja?\n\n5278: BAP-BAP-BAP-BAP\n\n5287: BIP-BAP-BAP-BAP\n\n5782: BAP-BAP-BAP-BAP\n\n5827: BIP-BIP-BAP-BAP\n\n8725: BIP-BIP-BAP-BAP\n\n?: BIP-BIP-BIP-BIP",
+    "correct": 8527,
+    "accepted": [
+      "8527"
+    ],
+    "explanation": "Az első próbálkozás (5278) alapján mind a négy számjegy szerepel a kódban, de egyik sincs a megfelelő helyen. Ezért a kód a 2, 5, 7 és 8 számjegyekből áll. A többi próbálkozásnál a BIP-ek száma azt mutatja, hány számjegy áll a helyén. Az összes megadott visszajelzést ellenőrizve az egyetlen megfelelő sorrend: 8527. Ennél a kódnál a 5287 és a 5827, valamint a 8725 próbálkozás is pontosan a megadott számú BIP-et adja. Tehát a robot kódja 8527.",
+    "reward": "🤖"
   },
   {
     "title": "A téglalap titka",
