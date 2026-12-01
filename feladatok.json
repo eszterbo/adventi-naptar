@@ -61,12 +61,15 @@
     "reward": "🍬"
   },
   {
-    "title": "Szögfejtő",
+    "title": "Az adventi csere-bere",
     "type": "number",
-    "question": "Egy háromszög két szöge 48° és 67°. Hány fokos a harmadik szög?",
-    "correct": 65,
-    "explanation": "A háromszög belső szögeinek összege 180°, ezért 180 − 48 − 67 = 65°.",
-    "reward": "📏"
+    "question": "Matyi elment egy adventi csere-berére. Magával hozta autós matrica gyűjteményét.\n\n3 matricáért 1 képeslapot lehetett kapni.\n\n1 kitűzőért 2 képeslapot és 1 matricát kellett adni.\n\n1 poszterért 1 kitűzőt és 2 matricát kellett adni.\n\nMatyi a cserék után 2 poszterrel, 1 kitűzővel és 2 matricával tér haza. Hány matricával indult el a csere-berére Matyi?",
+    "correct": 27,
+    "accepted": [
+      "27"
+    ],
+    "explanation": "Fejezzük ki minden tárgy értékét matricákban! 1 képeslap 3 matricát ér. 1 kitűzőért 2 képeslapot és 1 matricát kell adni, tehát 2 · 3 + 1 = 7 matrica az értéke. 1 poszterért 1 kitűzőt és 2 matricát kell adni, tehát 7 + 2 = 9 matrica az értéke. Matyi a végén 2 posztert, 1 kitűzőt és 2 matricát vitt haza, ezek összértéke: 2 · 9 + 7 + 2 = 27 matrica. Tehát Matyi 27 matricával indult.",
+    "reward": "🚗"
   },
   {
     "title": "A furcsa sorozat",
