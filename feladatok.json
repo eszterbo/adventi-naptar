@@ -26,12 +26,15 @@
     "reward": "🤖"
   },
   {
-    "title": "A téglalap titka",
+    "title": "A Mikulás manójának száma",
     "type": "number",
-    "question": "Egy téglalap kerülete 34 cm. Az egyik oldala 5 cm. Mekkora a területe cm²-ben?",
-    "correct": 60,
-    "explanation": "A két különböző oldal összege 17 cm, ezért a másik oldal 12 cm. A terület 5 · 12 = 60 cm².",
-    "reward": "📐"
+    "question": "Mikulás egyik manója felváltva mond igazat és hamisat. Gondolt egy számot és megfogalmaz nyolc állítást, amelyek közül az (1), (3), (5), (7) vagy a (2), (4), (6), (8) állítások mind igazak. (Nem tudjuk, hogy igazzal vagy hamissal kezdett.) Találd ki, melyik számra gondolt.\n\n1. Páros szám.\n2. Százasokra kerekített értéke 400.\n3. Tízesekre kerekített értéke 480.\n4. Számjegyeinek az összege 16.\n5. Számjegyeinek szorzata 64.\n6. Tízes szomszédjai a 440 és a 450.\n7. Minden számjegye páros.\n8. Osztható 5-tel.",
+    "correct": 482,
+    "accepted": [
+      "482"
+    ],
+    "explanation": "Két esetet kell megvizsgálnunk.\n\n1. Ha az 1., 3., 5. és 7. állítás igaz, akkor a szám páros, tízesekre kerekítve 480, és minden számjegye páros. A lehetséges számok: 480, 482 és 484. Ezek közül csak a 482 számjegyeinek szorzata 64, mert 4 · 8 · 2 = 64. Tehát ebben az esetben a szám 482. Ellenőrzés: a 2. állítás hamis (482 százasokra kerekítve 500), a 4. állítás hamis (a számjegyek összege 14), a 6. állítás hamis (a tízes szomszédai 480 és 490), a 8. állítás hamis (nem osztható 5-tel).\n\n2. Ha a 2., 4., 6. és 8. állítás igaz, akkor a szám százasokra kerekítve 400, a számjegyeinek összege 16, a tízes szomszédjai 440 és 450, továbbá osztható 5-tel. A 440 és 450 közötti, 5-tel osztható szám csak a 445. Ennek számjegyösszege azonban 4 + 4 + 5 = 13, nem 16, tehát ez az eset lehetetlen.\n\nÍgy az egyetlen megoldás: 482.",
+    "reward": "🎅"
   },
   {
     "title": "Prímszámvadászat",
