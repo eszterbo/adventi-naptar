@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500">
+<rect width="1500" height="500" rx="28" fill="#fffdf8"/>
+<g fill="none" stroke="#d7c69a" stroke-width="3"><rect x="15" y="15" width="470" height="470" rx="24"/><rect x="515" y="15" width="470" height="470" rx="24"/><rect x="1015" y="15" width="470" height="470" rx="24"/></g>
+<g font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="76" text-anchor="middle" dominant-baseline="middle">
+<text x="250" y="100">🦌</text><text x="130" y="260">🦌</text><text x="370" y="260">🦌</text><text x="130" y="420">🦌</text><text x="370" y="420">🦌</text>
+<text x="750" y="100">🦌</text><text x="630" y="260">🦌</text><text x="870" y="260">🦌</text><text x="630" y="420">🦌</text><text x="870" y="420">🦌</text>
+<text x="1250" y="100">🦌</text><text x="1130" y="260">🦌</text><text x="1370" y="260">🦌</text><text x="1130" y="420">🦌</text><text x="1370" y="420">🦌</text>
+</g>
+<g fill="none" stroke="#c07828" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+<!-- V: swap leader and front-left -->
+<path d="M205 145 C95 160 55 215 105 245"/><path d="M88 224 L105 245 L121 222"/>
+<path d="M165 290 C170 215 205 170 230 145"/><path d="M207 157 L230 145 L229 171"/>
+<!-- S: swap the two rows -->
+<path d="M600 310 L600 365"/><path d="M584 348 L600 370 L616 348"/>
+<path d="M660 365 L660 310"/><path d="M644 332 L660 305 L676 332"/>
+<path d="M840 310 L840 365"/><path d="M824 348 L840 370 L856 348"/>
+<path d="M900 365 L900 310"/><path d="M884 332 L900 305 L916 332"/>
+<!-- O: swap columns in both rows -->
+<path d="M1180 235 C1235 190 1270 190 1320 235"/><path d="M1296 210 L1324 237 L1287 240"/>
+<path d="M1320 285 C1270 330 1235 330 1180 285"/><path d="M1208 310 L1176 283 L1215 280"/>
+<path d="M1180 395 C1235 350 1270 350 1320 395"/><path d="M1296 370 L1324 397 L1287 400"/>
+<path d="M1320 445 C1270 480 1235 480 1180 445"/><path d="M1208 470 L1176 443 L1215 440"/>
+</g></svg>
