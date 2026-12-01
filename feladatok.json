@@ -19,7 +19,9 @@
     "type": "number",
     "question": "A robotom indításához egy négyjegyű szám a kód, melyet a gépem minden nap változtat.\n\nBetáplálok négyjegyű számokat. Ha a számjegyet a megfelelő helyi értéken eltaláltam, a robot azt mondja: BIP.\n\nHa egy számjegyet eltaláltam, de nem a megfelelő a helyi értéken, a robot azt mondja: BAP.\n\n(Először mindig a BIP-eket mondja, utána a BAP-okat). Az ábrán látható, hogy néhány próbálkozásra ma mit mondott a robotom. Melyik négyjegyű szám ma az indítás kódja?\n\n5278: BAP-BAP-BAP-BAP\n\n5287: BIP-BAP-BAP-BAP\n\n5782: BAP-BAP-BAP-BAP\n\n5827: BIP-BIP-BAP-BAP\n\n8725: BIP-BIP-BAP-BAP\n\n?: BIP-BIP-BIP-BIP",
     "correct": 8527,
-    "accepted": ["8527"],
+    "accepted": [
+      "8527"
+    ],
     "explanation": "Az első próbálkozás (5278) alapján mind a négy számjegy szerepel a kódban, de egyik sincs a megfelelő helyen. Ezért a kód a 2, 5, 7 és 8 számjegyekből áll. A többi próbálkozásnál a BIP-ek száma azt mutatja, hány számjegy áll a helyén. Az összes megadott visszajelzést ellenőrizve az egyetlen megfelelő sorrend: 8527. Ennél a kódnál a 5287 és a 5827, valamint a 8725 próbálkozás is pontosan a megadott számú BIP-et adja. Tehát a robot kódja 8527.",
     "reward": "🤖"
   },
@@ -28,7 +30,9 @@
     "type": "number",
     "question": "Mikulás egyik manója felváltva mond igazat és hamisat. Gondolt egy számot és megfogalmaz nyolc állítást, amelyek közül az (1), (3), (5), (7) vagy a (2), (4), (6), (8) állítások mind igazak. (Nem tudjuk, hogy igazzal vagy hamissal kezdett.) Találd ki, melyik számra gondolt.\n\n1. Páros szám.\n2. Százasokra kerekített értéke 400.\n3. Tízesekre kerekített értéke 480.\n4. Számjegyeinek az összege 16.\n5. Számjegyeinek szorzata 64.\n6. Tízes szomszédjai a 440 és a 450.\n7. Minden számjegye páros.\n8. Osztható 5-tel.",
     "correct": 482,
-    "accepted": ["482"],
+    "accepted": [
+      "482"
+    ],
     "explanation": "Két esetet kell megvizsgálnunk.\n\n1. Ha az 1., 3., 5. és 7. állítás igaz, akkor a szám páros, tízesekre kerekítve 480, és minden számjegye páros. A lehetséges számok: 480, 482 és 484. Ezek közül csak a 482 számjegyeinek szorzata 64, mert 4 · 8 · 2 = 64. Tehát ebben az esetben a szám 482. Ellenőrzés: a 2. állítás hamis (482 százasokra kerekítve 500), a 4. állítás hamis (a számjegyek összege 14), a 6. állítás hamis (a tízes szomszédai 480 és 490), a 8. állítás hamis (nem osztható 5-tel).\n\n2. Ha a 2., 4., 6. és 8. állítás igaz, akkor a szám százasokra kerekítve 400, a számjegyeinek összege 16, a tízes szomszédjai 440 és 450, továbbá osztható 5-tel. A 440 és 450 közötti, 5-tel osztható szám csak a 445. Ennek számjegyösszege azonban 4 + 4 + 5 = 13, nem 16, tehát ez az eset lehetetlen.\n\nÍgy az egyetlen megoldás: 482.",
     "reward": "🎅"
   },
@@ -37,7 +41,9 @@
     "type": "number",
     "question": "A Mikulás szánját 5 rénszarvas húzza: egy rénszarvas legelöl (a vezér), mögötte pedig a többiek ketten-ketten, két sort alkotva. A Mikulás 20 km-enként változtat a rénszarvasok elrendezésén: vagy a vezérszarvast cseréli az első sorban lévő baloldali szarvassal, vagy a sorokat cseréli, vagy az oszlopokat  (lásd az ábrát).\n\nA cserék sorrendje a következő: V, S, V, O, V, S, V, O, … és így tovább. Induláskor Rudolf rénszarvas a vezérszarvas.\n\nHány kilométer megtétele után lesz ismét ő a vezér?",
     "correct": 180,
-    "accepted": ["180"],
+    "accepted": [
+      "180"
+    ],
     "explanation": "Minden csere 20 km megtétele után történik. Kövessük Rudolf helyét a cserék után: induláskor ő a vezér. Az 1. (V) csere után az első sor bal oldalára kerül; a 2. (S) után a hátsó sor bal oldalára; a 3. (V) után is ott marad; a 4. (O) után a hátsó sor jobb oldalára; az 5. (V) után is ott marad; a 6. (S) után a középső sor jobb oldalára; a 7. (V) után is ott marad; a 8. (O) után az első sor jobb oldalára; a 9. (V) csere után pedig ismét a vezér helyére kerül. Ez összesen 9 csere, tehát 9 · 20 = 180 km.",
     "reward": "🦌",
     "imageUrl": "./images/renszarvas-cserék.svg",
@@ -48,7 +54,9 @@
     "type": "number",
     "question": "Egy nagy kosárban háromféle aszalt gyümölcsös bonbon van. Panna, Dóri és Bea kedvenc bonbonja más-más, ezért a következőket számolták:\n\nPanna kiszámolta, hogy 20 darabot kell kivennie, hogy biztosan legyen a kezében aszalt szilvás.\n\nDóri kiszámolta, hogy 16 darabot kell kivennie, hogy biztosan legyen a kezében aszalt meggyes.\n\nBea kiszámolta, hogy 13 darabot kell kivennie ahhoz, hogy biztosan legyen a kezében aszalt barackos csokoládé.\n\nHány darab bonbon van a dobozban?",
     "correct": 23,
-    "accepted": ["23"],
+    "accepted": [
+      "23"
+    ],
     "explanation": "Jelöljük a szilvás, meggyes és barackos bonbonok számát SZ, M és B betűkkel. Panna akkor biztosan húz szilvásat a 20. bonbonnal, ha legfeljebb 19 nem szilvás van: M + B = 19. Hasonlóan Dóri adataiból SZ + B = 15, Bea adataiból pedig SZ + M = 12. Adjuk össze a három egyenletet: 2(SZ + M + B) = 19 + 15 + 12 = 46. Így SZ + M + B = 23. Összesen tehát 23 bonbon van a kosárban.",
     "reward": "🍬"
   },
@@ -57,7 +65,9 @@
     "type": "number",
     "question": "Matyi elment egy adventi csere-berére. Magával hozta autós matrica gyűjteményét.\n\n3 matricáért 1 képeslapot lehetett kapni.\n\n1 kitűzőért 2 képeslapot és 1 matricát kellett adni.\n\n1 poszterért 1 kitűzőt és 2 matricát kellett adni.\n\nMatyi a cserék után 2 poszterrel, 1 kitűzővel és 2 matricával tér haza. Hány matricával indult el a csere-berére Matyi?",
     "correct": 27,
-    "accepted": ["27"],
+    "accepted": [
+      "27"
+    ],
     "explanation": "Fejezzük ki minden tárgy értékét matricákban! 1 képeslap 3 matricát ér. 1 kitűzőért 2 képeslapot és 1 matricát kell adni, tehát 2 · 3 + 1 = 7 matrica az értéke. 1 poszterért 1 kitűzőt és 2 matricát kell adni, tehát 7 + 2 = 9 matrica az értéke. Matyi a végén 2 posztert, 1 kitűzőt és 2 matricát vitt haza, ezek összértéke: 2 · 9 + 7 + 2 = 27 matrica. Tehát Matyi 27 matricával indult.",
     "reward": "🚗"
   },
@@ -66,9 +76,22 @@
     "type": "number",
     "question": "A “kutyamama+kölyök” szépségversenyre összesen 48 kutyus érkezett. Azonos számú kutyamamát neveztek 2 kölyökkel, 3 kölyökkel és 4 kölyökkel. Hány kölyökkutya vett részt a versenyen?",
     "correct": 36,
-    "accepted": ["36"],
+    "accepted": [
+      "36"
+    ],
     "explanation": "Jelöljük x-szel az egyes csoportokban szereplő kutyamamák számát. Ekkor x kutyamama érkezett 2 kölyökkel, x kutyamama 3 kölyökkel, és x kutyamama 4 kölyökkel. A kutyamamák száma összesen 3x, a kölyköké pedig 2x + 3x + 4x = 9x. Mivel összesen 48 kutyus érkezett, 3x + 9x = 48, vagyis 12x = 48, ezért x = 4. A kölyökkutyák száma így 9 · 4 = 36.",
     "reward": "🐾"
+  },
+  {
+    "title": "A kristálypaloták",
+    "type": "number",
+    "question": "Kristályország királya gyönyörű szép kristálypalotáit három lányának ajándékozta. A legidősebb királylány kapta a paloták felét és még egyet, a középső királylány kapta a maradék felét és még kettőt, a maradék hetet a legkisebb királylánynak ajándékozta. Hány kristálypalotája volt eredetileg a királynak?",
+    "correct": 38,
+    "accepted": [
+      "38"
+    ],
+    "explanation": "Visszafelé is gondolkodhatunk. A legkisebb lány 7 palotát kapott. A középső lány a maradék felét és még 2 palotát kapott, ezért a középső ajándékozás előtt 18 palota maradt: ennek a fele 9, és még 2 palota, vagyis 11 került a középső lányhoz, 7 pedig a legkisebbhez. A legidősebb lány után tehát 18 palota maradt. Ő az eredeti paloták felét és még egyet kapott, így az eredeti készlet másik fele 19 volt. Ezért a királynak eredetileg 38 palotája volt. Ellenőrzés: a legidősebb 20-at, a középső 11-et, a legkisebb 7-et kapott; összesen 38-at.",
+    "reward": "💎"
   },
   {
     "title": "Téli kockadobás",
