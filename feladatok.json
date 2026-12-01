@@ -122,12 +122,18 @@
     "imageAlt": "Négy egybevágó kisebb négyzetre osztott négyzet; a jobb felső és a bal alsó kis négyzet átlókkal négy-négy háromszögre osztva"
   },
   {
-    "title": "Átlók találkozása",
-    "type": "number",
-    "question": "Hány átlója van egy hatszögnek?",
-    "correct": 9,
-    "explanation": "Az n oldalú sokszög átlóinak száma n(n−3)/2. Hatszögnél 6·3/2 = 9.",
-    "reward": "⬡"
+    "title": "A kakas szépségverseny",
+    "type": "choice",
+    "question": "A kakas szépségversenyre Márton, János, Terka és Juli is benevezte csodaszép kakasát. A verseny után így mesélték el a történteket:\n\nMárton: János kakasa nyert.\n\nJános: Nem az én kakasom nyerte a versenyt.\n\nTerka: Biztos, hogy egyik fiú kakasa sem nyert.\n\nJuli: Terka szép kakasa nyerte a versenyt.\n\nKésőbb kiderült, hogy ketten igazat mondtak, ketten pedig nem mondtak igazat. Kinek a kakasa nyerte meg a versenyt?",
+    "options": {
+      "A": "Márton kakasa",
+      "B": "János kakasa",
+      "C": "Terka kakasa",
+      "D": "Juli kakasa"
+    },
+    "correct": "D",
+    "explanation": "Vizsgáljuk meg a négy lehetőséget!\n\nHa Márton vagy János kakasa nyert volna, akkor csak egy állítás lenne igaz. Ha Terka kakasa nyert volna, akkor három állítás lenne igaz. Ha viszont Juli kakasa nyert, akkor Márton állítása hamis, Jánosé igaz, Terka állítása igaz, Julié pedig hamis. Így pontosan ketten mondtak igazat és ketten hamisat, ahogyan a feladat feltételezi.\n\nTehát Juli kakasa nyerte a versenyt.",
+    "reward": "🐓"
   },
   {
     "title": "Két kocka",
