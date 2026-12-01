@@ -94,6 +94,21 @@
     "reward": "💎"
   },
   {
+    "title": "A háromfejű és hétfejű sárkányok",
+    "type": "twoNumbers",
+    "question": "A háromfejű sárkányok és a hétfejű sárkányok a sárkányok templomában gyülekeznek. A templomba csak mezítláb léphetnek be, ezért valamennyien levették a csizmájukat. Így a templom kapujában 13 pár csizmát, a templomban pedig 59 fejet számolhattunk meg. Hány háromfejű és hány hétfejű sárkány van a templomban?",
+    "answerLabels": [
+      "Háromfejű sárkányok száma",
+      "Hétfejű sárkányok száma"
+    ],
+    "correct": [
+      8,
+      5
+    ],
+    "explanation": "A 13 pár csizma 13 sárkányt jelent, tehát a háromfejű és a hétfejű sárkányok számának összege 13. Ha mind a 13 sárkány háromfejű lenne, összesen 13 · 3 = 39 fejet számolnánk. A valóságban 59 fej van, vagyis 59 − 39 = 20 fejjel több. Minden hétfejű sárkány 4-gyel több fejet jelent egy háromfejűnél, ezért 20 ÷ 4 = 5 hétfejű sárkány van. A többi 13 − 5 = 8 háromfejű. Tehát 8 háromfejű és 5 hétfejű sárkány van a templomban.",
+    "reward": "🐉"
+  },
+  {
     "title": "Téli kockadobás",
     "type": "choice",
     "question": "Egy szabályos hatoldalú dobókockával dobunk. Mennyi a 4-nél nagyobb dobás valószínűsége?",
@@ -261,21 +276,5 @@
     "correct": 102,
     "explanation": "Az 1–9 összege 45, a 10–19 számjegyeinek összege 1+2+…+9+10 = 55, a 20-é 2. Összesen 102.",
     "reward": "🔟"
-  },
-  {
-    "title": "Hiányzó művelet",
-    "type": "number",
-    "question": "Számítsd ki: 8 + 4 − 2. Mi az eredmény?",
-    "correct": 10,
-    "explanation": "8 + 4 − 2 = 10.",
-    "reward": "✏️"
-  },
-  {
-    "title": "Karácsonyi kihívás",
-    "type": "number",
-    "question": "Egy dobozban 3 piros és 2 arany dísz van. Hányféleképpen választhatsz ki 1 piros és 1 arany díszt?",
-    "correct": 6,
-    "explanation": "A 3 piros dísz bármelyikéhez 2 arany díszt választhatunk: 3·2 = 6.",
-    "reward": "🎄"
   }
 ]
