@@ -136,12 +136,21 @@
     "reward": "🐓"
   },
   {
-    "title": "Két kocka",
-    "type": "number",
-    "question": "Két szabályos dobókockával dobunk. Hányféle rendezett dobáspár összege lehet 7?",
-    "correct": 6,
-    "explanation": "A lehetőségek: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1). Összesen 6.",
-    "reward": "🎲"
+    "title": "A Loditos bolygó titka",
+    "type": "choice",
+    "question": "A Loditos nevű bolygón kék fejű és sárga fejű lények élnek, akik nagyon szeretnek lódítani, azaz – mit szépítsük – hazudni.\n\nA kék fejűek azokon a napokon mondanak igazat, amelyeknek a nevében szerepel a K betű, a többi napon hazudnak.\n\nA sárga fejűek az S betűt tartalmazó napokon mondanak igazat, a többi napon hazudnak. Odalátogatásunk első napján egy sárga fejű és egy kék fejű lény is azt állította: „Holnap igazat fogok mondani”. A hét melyik napján érkeztünk a bolygóra? (A hét napjait ott is ugyanúgy hívják, mint nálunk. Az sz és a cs betűk tartalmazzák az s betűt.)",
+    "options": {
+      "A": "Hétfő",
+      "B": "Kedd",
+      "C": "Szerda",
+      "D": "Csütörtök",
+      "E": "Péntek",
+      "F": "Szombat",
+      "G": "Vasárnap"
+    },
+    "correct": "F",
+    "explanation": "A kék fejűek kedden, csütörtökön és pénteken mondanak igazat. A sárga fejűek szerdán, csütörtökön, szombaton és vasárnap mondanak igazat.\n\nA „Holnap igazat fogok mondani” állítás akkor lehet összhangban a beszélő szabályával, ha a mai és a holnapi igazmondási státusza azonos: aki ma igazat mond, holnap is igazat mond; aki ma hazudik, holnap is hazudik.\n\nSzombaton a kék fejű hazudik, és vasárnap is hazudni fog. A sárga fejű szombaton igazat mond, és vasárnap is igazat fog mondani. Ezért mindketten a szabályuk szerint beszélnek.\n\nTehát szombaton érkeztünk.",
+    "reward": "👽"
   },
   {
     "title": "Kerület és terület",
