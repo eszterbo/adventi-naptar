@@ -50,12 +50,15 @@
     "imageAlt": "Három ábra a rénszarvasok vezér-, sor- és oszlopcseréjéről"
   },
   {
-    "title": "A zoknis fiók",
+    "title": "A bonbonos kosár",
     "type": "number",
-    "question": "Egy fiókban 5 piros, 6 kék és 4 zöld zokni van. Sötétben legalább hányat kell kihúzni, hogy biztosan legyen két azonos színű?",
-    "correct": 4,
-    "explanation": "Három zoknival még lehet mindhárom különböző színű. A negyedik biztosan párt alkot valamelyikkel.",
-    "reward": "🧦"
+    "question": "Egy nagy kosárban háromféle aszalt gyümölcsös bonbon van. Panna, Dóri és Bea kedvenc bonbonja más-más, ezért a következőket számolták:\n\nPanna kiszámolta, hogy 20 darabot kell kivennie, hogy biztosan legyen a kezében aszalt szilvás.\n\nDóri kiszámolta, hogy 16 darabot kell kivennie, hogy biztosan legyen a kezében aszalt meggyes.\n\nBea kiszámolta, hogy 13 darabot kell kivennie ahhoz, hogy biztosan legyen a kezében aszalt barackos csokoládé.\n\nHány darab bonbon van a dobozban?",
+    "correct": 23,
+    "accepted": [
+      "23"
+    ],
+    "explanation": "Jelöljük a szilvás, meggyes és barackos bonbonok számát SZ, M és B betűkkel. Panna akkor biztosan húz szilvásat a 20. bonbonnal, ha legfeljebb 19 nem szilvás van: M + B = 19. Hasonlóan Dóri adataiból SZ + B = 15, Bea adataiból pedig SZ + M = 12. Adjuk össze a három egyenletet: 2(SZ + M + B) = 19 + 15 + 12 = 46. Így SZ + M + B = 23. Összesen tehát 23 bonbon van a kosárban.",
+    "reward": "🍬"
   },
   {
     "title": "Szögfejtő",
