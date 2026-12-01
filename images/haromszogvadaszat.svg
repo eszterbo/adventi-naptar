@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <rect width="1000" height="1000" fill="#ffffff"/>
+  <g fill="none" stroke="#173f78" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="100" y="100" width="800" height="800"/>
+    <path d="M500 100 V900 M100 500 H900"/>
+    <path d="M500 100 L900 500 M900 100 L500 500"/>
+    <path d="M100 500 L500 900 M500 500 L100 900"/>
+  </g>
+</svg>
