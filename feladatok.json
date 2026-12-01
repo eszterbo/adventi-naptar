@@ -35,7 +35,7 @@
   {
     "title": "Rudolf és a rénszarvasok",
     "type": "number",
-    "question": "A Mikulás szánját 5 rénszarvas húzza: egy rénszarvas legelöl (a vezér), mögötte pedig a többiek ketten-ketten, két sort alkotva. A Mikulás 20 km-enként változtat a rénszarvasok elrendezésén: vagy a sorokat cseréli, vagy az oszlopokat, vagy a vezérszarvast cseréli az első sorban lévő baloldali szarvassal (lásd az ábrát).\n\nA cserék sorrendje a következő: V, S, V, O, V, S, V, O, … és így tovább. Induláskor Rudolf rénszarvas a vezérszarvas.\n\nHány kilométer megtétele után lesz ismét ő a vezér?",
+    "question": "A Mikulás szánját 5 rénszarvas húzza: egy rénszarvas legelöl (a vezér), mögötte pedig a többiek ketten-ketten, két sort alkotva. A Mikulás 20 km-enként változtat a rénszarvasok elrendezésén: vagy a vezérszarvast cseréli az első sorban lévő baloldali szarvassal, vagy a sorokat cseréli, vagy az oszlopokat  (lásd az ábrát).\n\nA cserék sorrendje a következő: V, S, V, O, V, S, V, O, … és így tovább. Induláskor Rudolf rénszarvas a vezérszarvas.\n\nHány kilométer megtétele után lesz ismét ő a vezér?",
     "correct": 180,
     "accepted": ["180"],
     "explanation": "Minden csere 20 km megtétele után történik. Kövessük Rudolf helyét a cserék után: induláskor ő a vezér. Az 1. (V) csere után az első sor bal oldalára kerül; a 2. (S) után a hátsó sor bal oldalára; a 3. (V) után is ott marad; a 4. (O) után a hátsó sor jobb oldalára; az 5. (V) után is ott marad; a 6. (S) után a középső sor jobb oldalára; a 7. (V) után is ott marad; a 8. (O) után az első sor jobb oldalára; a 9. (V) csere után pedig ismét a vezér helyére kerül. Ez összesen 9 csere, tehát 9 · 20 = 180 km.",
