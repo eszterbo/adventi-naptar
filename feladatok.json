@@ -45,7 +45,9 @@
       "180"
     ],
     "explanation": "Minden csere 20 km megtétele után történik. Kövessük Rudolf helyét a cserék után: induláskor ő a vezér. Az 1. (V) csere után az első sor bal oldalára kerül; a 2. (S) után a hátsó sor bal oldalára; a 3. (V) után is ott marad; a 4. (O) után a hátsó sor jobb oldalára; az 5. (V) után is ott marad; a 6. (S) után a középső sor jobb oldalára; a 7. (V) után is ott marad; a 8. (O) után az első sor jobb oldalára; a 9. (V) csere után pedig ismét a vezér helyére kerül. Ez összesen 9 csere, tehát 9 · 20 = 180 km.",
-    "reward": "🦌"
+    "reward": "🦌",
+    "imageUrl": "./images/renszarvas-cserék.svg",
+    "imageAlt": "Három ábra a rénszarvasok vezér-, sor- és oszlopcseréjéről"
   },
   {
     "title": "A zoknis fiók",
