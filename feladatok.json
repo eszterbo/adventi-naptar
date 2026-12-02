@@ -166,19 +166,19 @@
     "imageAlt": "Öt egyforma méretű dobókocka kereszt alakban összeragasztva: három vízszintesen, egy fölül és egy alul"
   },
   {
-    "title": "Életkor-rejtvény",
-    "type": "choice",
-    "question": "Anna kétszer olyan idős, mint Béla. Kettejük életkorának összege 36 év. Hány éves Anna?",
-    "options": {
-      "A": "12",
-      "B": "16",
-      "C": "18",
-      "D": "24",
-      "E": "28"
-    },
-    "correct": "D",
-    "explanation": "Ha Béla 12 éves, Anna 24 éves, és az összegük 36.",
-    "reward": "🕰️"
+    "title": "Maki majom mozgó kockái",
+    "type": "number",
+    "question": "Maki majom a „mozgó kockák” labirintusában játszott. A labirintus felülnézete látható az ábrán. A labirintusban valamennyi sötéttel jelzett kocka mozdítható, egyszer áttolható valamelyik szomszédos mezőre. Például a C2-n álló kocka áttolható a B2-re vagy a C1-re, de a B1-re és a D1-re nem. Legkevesebb hány kockát kell eltolnia Maki Majomnak, hogy végig tudjon haladni a labirintuson az A2-nél lévő bejárattól a J9-nél lévő kijáratig?",
+    "correct": 3,
+    "accepted": [
+      "3"
+    ],
+    "explanation": "A kijutáshoz ezt a három kockát kell eltolni: D2 → D3, F3 → F4 és I7 → H7. Ezután Maki útvonala: B2 → B1 → C1 → D1 → D2 → E2 → F2 → F3 → G3 → G4 → H4 → H5 → I5 → I6 → I7 → J7 → J8 → J9. A kijárat a J9 mezőtől jobbra van.\n\nMiért nem elég kettő? A labirintusban bármely, a bejárattól a kijáratig vezető út legalább három eredetileg sötét mezőt érint. Egy kocka eltolása csak a saját mezőjét szabadítja fel, és egy kocka csak egyszer mozdítható el, ezért legalább három kockát kell eltolni. A fenti három eltolás valóban lehetővé teszi a kijutást, tehát a minimum 3.",
+    "reward": "🐒",
+    "imageUrl": "./images/maki-labirintus-feladat.svg",
+    "imageAlt": "A Maki majom mozgó kockás labirintusának 10 soros, A–J oszlopos rácsa; a sötét mezőkön mozdítható kockák állnak, a bejárat balról az A2-nél, a kijárat jobbra a J9-nél van.",
+    "solutionImageUrl": "./images/maki-labirintus-megoldas.svg",
+    "solutionImageAlt": "A labirintus megoldása: kék vonal mutatja Maki útvonalát, piros nyilak a D2–D3, F3–F4 és I7–H7 kockaeltolásokat."
   },
   {
     "title": "Kézfogások",
