@@ -1,4 +1,4 @@
-# Erdei matematikai adventi naptár
+#  matematikai adventi naptár
 
 ## Fájlok
 - `index.html`: a naptár megjelenése és működése.
