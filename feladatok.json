@@ -198,7 +198,7 @@
       6,
       20
     ],
-    "explanation": "Jelöljük a betűk értékét a megfelelő kisbetűkkel. A NYÁRS = 54 és az ÁRNY = 44 egyenleteket kivonva kapjuk, hogy s = 10. Az ÁRNY = 44 alapján a + r + n = 44. A SÁR = 34 miatt s + a + r = 34, tehát a + r = 24, így n = 20. A KÁR = 30 egyenletből k + a + r = 30, ezért k = 6. Végül a SÁRKÁNY = 76 egyenletben s + 2a + r + k + n = 76. Behelyettesítve: 10 + 2a + 24 + 6 + 20 = 76, innen 2a = 16, vagyis a = 8? Ellenőrizzük: az egyenletek betűnkénti összege alapján a SÁRKÁNY kifejezés S+Á+R+K+Á+NY = 10 + 2·16 + 8 + 6 + 20 = 76, ezért Á = 16 és R = 8. Tehát a megoldás: S=10, Á=16, R=8, K=6, NY=20.",
+    "explanation": "Jelöljük a betűk értékét s, á, r, k és ny betűkkel. A NYÁRS = 54 és az ÁRNY = 44 egyenleteket kivonva kapjuk, hogy s = 10. A SÁR = 34 egyenletből így á + r = 24. Az ÁRNY = 44 alapján ny = 20, a KÁR = 30 alapján pedig k = 6. Végül a SÁRKÁNY = 76 egyenlet: s + 2á + r + k + ny = 76. Behelyettesítve: 10 + 2á + r + 6 + 20 = 76, vagyis 2á + r = 40. Mivel á + r = 24, a két egyenlet különbségéből á = 16, így r = 8. Tehát a megoldás: S=10, Á=16, R=8, K=6, NY=20.",
     "reward": "🐉"
   },
   {
