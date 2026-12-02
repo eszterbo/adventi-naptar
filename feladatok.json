@@ -214,19 +214,16 @@
     "solutionImageAlt": "A teljesen kitöltött 5×5-ös négyzet; az eredeti kérdőjelek helyén az 5, 3 és 2 számok láthatók."
   },
   {
-    "title": "Melyik a nagyobb?",
-    "type": "choice",
-    "question": "Melyik tört nagyobb: 3/4 vagy 5/8?",
-    "options": {
-      "A": "3/4",
-      "B": "5/8",
-      "C": "Egyenlők",
-      "D": "Nem összehasonlíthatók",
-      "E": "Mindkettő 1-nél nagyobb"
-    },
-    "correct": "A",
-    "explanation": "3/4 = 6/8, ami nagyobb, mint 5/8.",
-    "reward": "⚖️"
+    "title": "Piri és a repedező jégtábla",
+    "type": "number",
+    "question": "Piri, a pingvin az ábrán látható jégtáblán áll. Egyszer csak egy repedés jelenik meg az 1. szaggatott vonal mentén, majd a tábla a repedés mentén kettéválik. Nem sokkal később hasonló történik a 2., majd a 3. és végül a 4. vonal mentén is. Minden alkalommal, amikor Piri egy olyan jégtáblán áll, amin megjelenik egy repedés, még a szétválás előtt rááll a két rész közül a nagyobbra. Hány négyzetméter területű jégtáblán áll Piri a negyedik szétválás után, ha az ábrán egy kis négyzet oldala 1 méter?",
+    "imageUrl": "./images/piri-jegtabla-17.svg",
+    "imageAlt": "A jégtábla alakja és a négy számozott, piros szaggatott repedésvonal.",
+    "correct": 5,
+    "explanation": "Az 1. vágás a jégtáblát 17 m²-es és 16 m²-es részre osztja, ezért Piri a 17 m²-es részen marad. A 2. vágás ezt 9 m²-es és 8 m²-es részre osztja, így a 9 m²-es részt választja. A 3. vágás a 9 m²-es részt 5 m²-es és 4 m²-es részre osztja, ezért Piri az 5 m²-es részen marad. A 4. vágás ezt a részt már nem érinti, így a területe 5 m² marad.",
+    "solutionImageUrl": "./images/piri-jegtabla-megoldas-17.svg",
+    "solutionImageAlt": "A negyedik vágás után Piri által választott, sárgával kiemelt 5 négyzetméteres jégtáblarész.",
+    "reward": "🐧"
   },
   {
     "title": "Téglatest",
