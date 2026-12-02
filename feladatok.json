@@ -160,7 +160,7 @@
     "accepted": [
       "68"
     ],
-    "explanation": "Az öt kockán összesen 5 · 21 = 105 pötty van. A középső kocka négy oldallapja érintkezik a négy külső kockával. Ezek a középső kockán két-két szemközti lapot alkotnak, ezért a letakart pöttyök száma (1 + 6) + (2 + 5) = 14, bárhogyan forgatjuk is a kockát. A négy külső kockán egy-egy lap van letakarva. Ahhoz, hogy a látható pöttyök száma a lehető legkisebb legyen, ezekre a lapokra 6 pöttyöt teszünk. Ekkor a látható pöttyök összege 105 − 14 − 4 · 6 = 67. Ez a legkisebb lehetséges összeg, de páratlan. A legkisebb páros összeghez az egyik külső kockán 6 helyett 5 pöttyös lapot kell elrejteni. Így az összeg 67 + 1 = 68.",
+    "explanation": "Az öt kockán összesen 5 · 21 = 105 pötty van. A középső kocka négy oldallapja érintkezik a négy külső kockával. Ezek a középső kockán két-két szemközti lapot alkotnak, ezért a letakart pöttyök száma 2 x 7 = 14, bárhogyan forgatjuk is a kockát. A négy külső kockán egy-egy lap van letakarva. Ahhoz, hogy a látható pöttyök száma a lehető legkisebb legyen, ezekre az eltakart lapokra 6 pöttyöt teszünk. Ekkor a látható pöttyök összege 105 − 14 − 4 · 6 = 67. Ez a legkisebb lehetséges összeg, de páratlan. A legkisebb páros összeghez az egyik külső kockán 6 helyett 5 pöttyös lapot kell elrejteni. Így az összeg 67 + 1 = 68.",
     "reward": "🎲",
     "imageUrl": "./images/ot-kocka.svg",
     "imageAlt": "Öt egyforma méretű dobókocka kereszt alakban összeragasztva: három vízszintesen, egy fölül és egy alul"
