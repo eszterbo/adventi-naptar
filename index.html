@@ -91,8 +91,9 @@ function showTask(i){
  } else if(activeTask.type==='number'){
   const input=document.createElement('input');input.type='text';input.inputMode='decimal';input.autocomplete='off';input.id='numericAnswer';input.className='numeric-input';input.placeholder='Írd ide a számot';input.setAttribute('aria-label','Válasz számmal');
   $('answerNumeric').appendChild(input);
- } else if(activeTask.type==='twoNumbers'){
-  (activeTask.answerLabels||['Első szám','Második szám']).forEach((label,i)=>{
+ } else if(activeTask.type==='twoNumbers' || activeTask.type==='multiNumbers'){
+  const count=activeTask.type==='twoNumbers'?2:activeTask.answerLabels.length;
+  (activeTask.answerLabels||Array.from({length:count},(_,i)=>'Érték '+(i+1))).forEach((label,i)=>{
    const caption=document.createElement('label');caption.textContent=label;caption.style.display='block';caption.style.font='600 .95rem system-ui';caption.style.marginTop='8px';
    const input=document.createElement('input');input.type='text';input.inputMode='numeric';input.autocomplete='off';input.id='numericAnswer'+i;input.className='numeric-input';input.placeholder='Írd ide a számot';input.setAttribute('aria-label',label);
    $('answerNumeric').append(caption,input);
@@ -108,9 +109,10 @@ function checkAnswer(event){
   const selected=document.querySelector('input[name="answer"]:checked');
   if(!selected){$('feedback').textContent='Válassz egy lehetőséget!';$('feedback').className='feedback wrong';return;}
   entered=selected.value;
- } else if(activeTask.type==='twoNumbers'){
-  const values=[0,1].map(i=>$('numericAnswer'+i)?.value.trim()??'');
-  if(values.some(v=>!v)){$('feedback').textContent='Töltsd ki mindkét mezőt!';$('feedback').className='feedback wrong';return;}
+ } else if(activeTask.type==='twoNumbers' || activeTask.type==='multiNumbers'){
+  const count=activeTask.type==='twoNumbers'?2:activeTask.correct.length;
+  const values=Array.from({length:count},(_,i)=>$('numericAnswer'+i)?.value.trim()??'');
+  if(values.some(v=>!v)){$('feedback').textContent='Tölts ki minden mezőt!';$('feedback').className='feedback wrong';return;}
   entered=values.join('|');
  } else {
   entered=$('numericAnswer')?.value ?? '';
@@ -118,9 +120,10 @@ function checkAnswer(event){
  }
  let correct=false;
  if(activeTask.type==='choice') correct=entered.toUpperCase()===String(activeTask.correct).toUpperCase();
- else if(activeTask.type==='twoNumbers'){
+ else if(activeTask.type==='twoNumbers' || activeTask.type==='multiNumbers'){
   const expected=activeTask.correct.map(normalizeNumber);
-  correct=entered.split('|').map(normalizeNumber).every((v,i)=>v===expected[i]);
+  const actual=entered.split('|').map(normalizeNumber);
+  correct=actual.length===expected.length && actual.every((v,i)=>v===expected[i]);
  } else {
   const accepted=[activeTask.correct,...(activeTask.accepted||[])].map(normalizeNumber);
   correct=accepted.includes(normalizeNumber(entered));
