@@ -217,7 +217,7 @@
     "title": "Piri és a repedező jégtábla",
     "type": "number",
     "question": "Piri, a pingvin az ábrán látható jégtáblán áll. Egyszer csak egy repedés jelenik meg az 1. szaggatott vonal mentén, majd a tábla a repedés mentén kettéválik. Nem sokkal később hasonló történik a 2., majd a 3. és végül a 4. vonal mentén is. Minden alkalommal, amikor Piri egy olyan jégtáblán áll, amin megjelenik egy repedés, még a szétválás előtt rááll a két rész közül a nagyobbra. Hány négyzetméter területű jégtáblán áll Piri a negyedik szétválás után, ha az ábrán egy kis négyzet oldala 1 méter?",
-    "imageUrl": "./images/piri-jegtabla-17.svg",
+    "imageUrl": "./images/piri-jegtabla-17-v2.svg",
     "imageAlt": "A jégtábla alakja és a négy számozott, piros szaggatott repedésvonal.",
     "correct": 5,
     "explanation": "Az 1. vágás a jégtáblát 17 m²-es és 16 m²-es részre osztja, ezért Piri a 17 m²-es részen marad. A 2. vágás ezt 9 m²-es és 8 m²-es részre osztja, így a 9 m²-es részt választja. A 3. vágás a 9 m²-es részt 5 m²-es és 4 m²-es részre osztja, ezért Piri az 5 m²-es részen marad. A 4. vágás ezt a részt már nem érinti, így a területe 5 m² marad.",
