@@ -226,12 +226,12 @@
     "reward": "🐧"
   },
   {
-    "title": "Téglatest",
+    "title": "Zsófi számkártyái",
     "type": "number",
-    "question": "Egy téglatest élei 2 cm, 3 cm és 5 cm hosszúak. Mennyi a térfogata cm³-ben?",
-    "correct": 30,
-    "explanation": "A térfogat: 2·3·5 = 30 cm³.",
-    "reward": "📦"
+    "question": "Zsófi kapott nyolc számkártyát az alábbi számjegyekkel: 2, 0, 2, 6, 2, 0, 2, 7. Ezeket szeretné elhelyezni az alábbi műveletben úgy, hogy minden négyzetbe pontosan egy számkártyát tesz.\n\n(□ + □) · (□ − □ + □ − □ + □ − □)\n\nMi a legnagyobb szám, amit így kaphat a műveletsor eredményeként?",
+    "correct": 72,
+    "explanation": "Egy megfelelő elrendezés:\n(2 + 6) · (2 − 0 + 2 − 0 + 7 − 2) = 8 · 9 = 72.\n\nMiért nem lehet ennél nagyobb? Az első zárójel két számjegyének lehetséges összegei alapján ellenőrizhetjük a lehetőségeket. Ha az első összeg 8 (6 és 2), akkor a maradék számjegyekből a második zárójel legfeljebb 9 lehet, így a szorzat legfeljebb 72. Ha az első összeg 9 (7 és 2), akkor a második zárójel legfeljebb 8, a szorzat szintén legfeljebb 72. A többi lehetséges első összeg esetén a szorzat legfeljebb 52. Ezért a legnagyobb elérhető érték 72.",
+    "reward": "🃏"
   },
   {
     "title": "Oszthatósági próba",
