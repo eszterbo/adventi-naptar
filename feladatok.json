@@ -181,12 +181,25 @@
     "solutionImageAlt": "A labirintus megoldása: kék vonal mutatja Maki útvonalát, piros nyilak a D2–D3, F3–F4 és I7–H7 kockaeltolásokat."
   },
   {
-    "title": "Kézfogások",
-    "type": "number",
-    "question": "Öt barát mindenki mindenkivel pontosan egyszer kezet fog. Hány kézfogás történik?",
-    "correct": 10,
-    "explanation": "Minden kézfogás egy párhoz tartozik: 5·4/2 = 10 pár.",
-    "reward": "🤝"
+    "title": "A sárkány titkos számértékei",
+    "type": "multiNumbers",
+    "question": "A sárkány egy titkos nyelven írja le a számokat. Minden betű egy számjegyet jelöl. Az azonos betűk értéke azonos, a különböző betűk értéke különböző.\\n\\nSÁRKÁNY = 76\\nÁRNY = 44\\nSÁR = 34\\nNYÁRS = 54\\nKÁR = 30\\n\\nMennyi az egyes betűk értéke? Add meg az S, Á, R, K és NY értékét ebben a sorrendben!",
+    "answerLabels": [
+      "S értéke",
+      "Á értéke",
+      "R értéke",
+      "K értéke",
+      "NY értéke"
+    ],
+    "correct": [
+      10,
+      16,
+      8,
+      6,
+      20
+    ],
+    "explanation": "Jelöljük a betűk értékét a megfelelő kisbetűkkel. A NYÁRS = 54 és az ÁRNY = 44 egyenleteket kivonva kapjuk, hogy s = 10. Az ÁRNY = 44 alapján a + r + n = 44. A SÁR = 34 miatt s + a + r = 34, tehát a + r = 24, így n = 20. A KÁR = 30 egyenletből k + a + r = 30, ezért k = 6. Végül a SÁRKÁNY = 76 egyenletben s + 2a + r + k + n = 76. Behelyettesítve: 10 + 2a + 24 + 6 + 20 = 76, innen 2a = 16, vagyis a = 8? Ellenőrizzük: az egyenletek betűnkénti összege alapján a SÁRKÁNY kifejezés S+Á+R+K+Á+NY = 10 + 2·16 + 8 + 6 + 20 = 76, ezért Á = 16 és R = 8. Tehát a megoldás: S=10, Á=16, R=8, K=6, NY=20.",
+    "reward": "🐉"
   },
   {
     "title": "Törtek a pizzán",
