@@ -168,7 +168,7 @@
   {
     "title": "Maki majom mozgó kockái",
     "type": "number",
-    "question": "Maki majom a „mozgó kockák” labirintusában játszott. A labirintus felülnézete látható az ábrán. A labirintusban valamennyi sötéttel jelzett kocka mozdítható, egyszer áttolható valamelyik szomszédos mezőre. Például a C2-n álló kocka áttolható a B2-re vagy a C1-re, de a B1-re és a D1-re nem. Legkevesebb hány kockát kell eltolnia Maki Majomnak, hogy végig tudjon haladni a labirintuson az A2-nél lévő bejárattól a J9-nél lévő kijáratig?",
+    "question": "Maki majom a „mozgó kockák” labirintusában játszott. A labirintus felülnézete látható az ábrán. A labirintusban valamennyi sötéttel jelzett kocka mozdítható, egyszer áttolható valamelyik üres szomszédos mezőre. Például a C2-n álló kocka áttolható a B2-re vagy a C1-re, de a B1-re és a D1-re nem. Legkevesebb hány kockát kell eltolnia Maki Majomnak, hogy végig tudjon haladni a labirintuson az A2-nél lévő bejárattól a J9-nél lévő kijáratig?",
     "correct": 3,
     "accepted": [
       "3"
