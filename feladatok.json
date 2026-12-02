@@ -183,7 +183,7 @@
   {
     "title": "A sárkány titkos számértékei",
     "type": "multiNumbers",
-    "question": "A sárkány egy titkos nyelven írja le a számokat. Minden betű egy számjegyet jelöl. Az azonos betűk értéke azonos, a különböző betűk értéke különböző.\\n\\nSÁRKÁNY = 76\\nÁRNY = 44\\nSÁR = 34\\nNYÁRS = 54\\nKÁR = 30\\n\\nMennyi az egyes betűk értéke? Add meg az S, Á, R, K és NY értékét ebben a sorrendben!",
+    "question": "A sárkány egy titkos nyelven írja le a számokat. Minden betű egy számjegyet jelöl. Az azonos betűk értéke azonos, a különböző betűk értéke különböző.\n\nSÁRKÁNY = 76\nÁRNY = 44\nSÁR = 34\nNYÁRS = 54\nKÁR = 30\n\nMennyi az egyes betűk értéke? Add meg az S, Á, R, K és NY értékét ebben a sorrendben!",
     "answerLabels": [
       "S értéke",
       "Á értéke",
