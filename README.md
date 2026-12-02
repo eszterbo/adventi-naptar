@@ -4,8 +4,7 @@
 - `index.html`: a naptár megjelenése és működése.
 - `feladatok.json`: a 24 napi feladat. Jövőre ezt a fájlt kell lecserélni vagy szerkeszteni; az oldal kódjához nem kell nyúlni.
 
-## Feltöltés GitHub Pages-re
-Töltsd fel mindkét fájlt ugyanabba a mappába (a repository gyökerébe), és commitold őket. Fontos, hogy a `feladatok.json` pontosan ezen a néven, az `index.html` mellett legyen.
+
 
 ## Feladat szerkesztése
 A `feladatok.json` egy 24 elemű lista. Az első elem december 1., a második december 2. és így tovább.
