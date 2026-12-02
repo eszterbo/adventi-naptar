@@ -1,29 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="520" viewBox="0 0 520 520">
-  <rect width="520" height="520" fill="#ffffff"/>
-  <g stroke="#102b60" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
-    <!-- bal oldali kocka -->
-    <path d="M55 180 L90 145 L190 145 L155 180 Z" fill="#f8fbff"/>
-    <path d="M155 180 L190 145 L190 245 L155 280 Z" fill="#dcecf8"/>
-    <rect x="55" y="180" width="100" height="100" fill="#ffffff"/>
-    <!-- középső kocka -->
-    <path d="M155 80 L190 45 L290 45 L255 80 Z" fill="#f8fbff"/>
-    <path d="M255 80 L290 45 L290 145 L255 180 Z" fill="#dcecf8"/>
-    <rect x="155" y="80" width="100" height="100" fill="#ffffff"/>
-    <!-- jobb oldali kocka -->
-    <path d="M255 180 L290 145 L390 145 L355 180 Z" fill="#f8fbff"/>
-    <path d="M355 180 L390 145 L390 245 L355 280 Z" fill="#dcecf8"/>
-    <rect x="255" y="180" width="100" height="100" fill="#ffffff"/>
-    <!-- alsó középső kocka -->
-    <path d="M155 280 L255 280 L290 245 L190 245 Z" fill="#f8fbff"/>
-    <path d="M255 280 L290 245 L290 345 L255 380 Z" fill="#dcecf8"/>
-    <rect x="155" y="280" width="100" height="100" fill="#ffffff"/>
-    <!-- felső középső kocka -->
-    <path d="M155 80 L190 45 L290 45 L255 80 Z" fill="#f8fbff"/>
-  </g>
-  <!-- illesztési vonalak és tiszta külső kontúr -->
-  <g fill="none" stroke="#102b60" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M55 180 L90 145 L190 145 L190 45 L290 45 L290 145 L390 145 L390 245 L355 280 L290 280 L290 345 L255 380 L155 380 L155 280 L55 280 Z"/>
-    <path d="M155 180 V280 M255 80 V180 M255 280 V380 M155 180 H255 M255 180 H355"/>
-    <path d="M55 180 L90 145 M155 180 L190 145 M255 180 L290 145 M355 180 L390 145"/>
-  </g>
+<rect width="520" height="520" fill="#fff"/>
+<g stroke="#102b60" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+  <!-- bal oldali kocka -->
+  <path d="M55 180 L90 145 L190 145 L155 180 Z" fill="#f8fbff"/>
+  <rect x="55" y="180" width="100" height="100" fill="#fff"/>
+  <!-- jobb oldali kocka -->
+  <path d="M255 180 L290 145 L390 145 L355 180 Z" fill="#f8fbff"/>
+  <path d="M355 180 L390 145 L390 245 L355 280 Z" fill="#dcecf8"/>
+  <rect x="255" y="180" width="100" height="100" fill="#fff"/>
+  <!-- középső kocka -->
+  <rect x="155" y="180" width="100" height="100" fill="#fff"/>
+  <!-- felső kocka -->
+  <path d="M155 80 L190 45 L290 45 L255 80 Z" fill="#f8fbff"/>
+  <path d="M255 80 L290 45 L290 145 L255 180 Z" fill="#dcecf8"/>
+  <rect x="155" y="80" width="100" height="100" fill="#fff"/>
+  <!-- alsó kocka -->
+  <path d="M155 280 L255 280 L290 245 L190 245 Z" fill="#f8fbff"/>
+  <path d="M255 280 L290 245 L290 345 L255 380 Z" fill="#dcecf8"/>
+  <rect x="155" y="280" width="100" height="100" fill="#fff"/>
+</g>
+<g fill="none" stroke="#102b60" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M55 180 L90 145 L190 145 L190 45 L290 45 L290 145 L390 145 L390 245 L355 280 L290 280 L290 345 L255 380 L155 380 L155 280 L55 280 Z"/>
+  <path d="M155 180 V280 M255 80 V180 M255 280 V380"/>
+  <path d="M55 180 L90 145 M255 180 L290 145 M355 180 L390 145"/>
+  <path d="M155 180 H255 M255 180 H355"/>
+</g>
 </svg>
