@@ -93,7 +93,7 @@ function showTask(i){
   const host=document.createElement('div');host.className='letter-grids';
   activeTask.letterGrids.forEach(grid=>{
    const block=document.createElement('section');block.className='letter-grid-block';
-   const title=document.createElement('div');title.className='letter-grid-title';title.textContent=grid.label;block.appendChild(title);
+   if(grid.label){const title=document.createElement('div');title.className='letter-grid-title';title.textContent=grid.label;block.appendChild(title);}
    const table=document.createElement('table');table.className='letter-grid';
    grid.cells.forEach(row=>{
     const tr=document.createElement('tr');
