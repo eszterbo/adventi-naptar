@@ -109,8 +109,8 @@ function showTask(i){
    const text=document.createElement('span');text.textContent=`${letter}) ${label}`;
    wrap.append(control,text);$('answerChoices').appendChild(wrap);
   });
- } else if(activeTask.type==='number'){
-  const input=document.createElement('input');input.type='text';input.inputMode='decimal';input.autocomplete='off';input.id='numericAnswer';input.className='numeric-input';input.placeholder='Írd ide a számot';input.setAttribute('aria-label','Válasz számmal');
+ } else if(activeTask.type==='number' || activeTask.type==='text'){
+  const input=document.createElement('input');input.type='text';input.inputMode=activeTask.type==='number'?'decimal':'text';input.autocomplete='off';input.id='numericAnswer';input.className='numeric-input';input.placeholder=activeTask.type==='number'?'Írd ide a számot':'Írd ide a megfejtést';input.setAttribute('aria-label',activeTask.type==='number'?'Válasz számmal':'A megfejtés');
   $('answerNumeric').appendChild(input);
  } else if(activeTask.type==='twoNumbers' || activeTask.type==='multiNumbers'){
   const count=activeTask.type==='twoNumbers'?2:activeTask.answerLabels.length;
