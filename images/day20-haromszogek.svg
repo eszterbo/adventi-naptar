@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="900" viewBox="0 0 1000 900">
+<rect width="100%" height="100%" fill="white"/>
+<g fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 840 L440 181.82 L820 840 Z"/>
+<path d="M250 510.91 L440 510.91 L535 346.37 L440 181.82"/>
+<path d="M250 510.91 L440 840"/>
+<path d="M250 510.91 L345 675.46 L440 510.91"/>
+<path d="M440 510.91 L535 675.46 L630 840"/>
+<path d="M440 510.91 L630 840"/>
+<path d="M535 346.37 L630 510.91 L535 675.46"/>
+<path d="M630 510.91 L820 840"/>
+<path d="M440 840 L630 840"/>
+</g>
+<g fill="#111" text-anchor="middle" dominant-baseline="central" font-family="Georgia, 'Times New Roman', serif" font-size="46">
+<text x="250" y="730">A</text><text x="345" y="566">B</text><text x="416" y="388">C</text><text x="464" y="717">D</text><text x="535" y="511">E</text><text x="654" y="717">F</text>
+</g></svg>
