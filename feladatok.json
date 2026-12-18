@@ -236,28 +236,53 @@
   {
     "title": "Mini, a Mikulás főmanója",
     "type": "number",
-    "question": "Mini, a Mikulás főmanója elfelejtette az ajándékraktár zárjához a kódot. Ajajj!\n\nDe szerencsére megtalálta azt a lapot, ahol a biztonság kedvéért a kódot elrejtette.\n\nA kód 🌲🌲🔔🌲, ahol 🌲 helyére ugyanazt a számjegyet, 🔔 helyére pedig egy másik számjegyet kell írni.\n\n🌲🌲🔔🌲3 − 🌲1🔔🌲 = 7050🔔\n\nMelyik négyjegyű kódot kell beírni az ajándékraktár zárjába?",
+    "question": "Mini, a Mikulás főmanója elfelejtette az ajándékraktár zárjához a kódot. Ajajj!\n\nDe szerencsére megtalálta azt a lapot, ahol a biztonság kedvéért a kódot elrejtette.\n\nA kód 🌲🌲🔔🌲, ahol 🌲 helyére ugyanazt a számjegyet, 🔔 helyére pedig egy másik számjegyet kell írni.\n\nEgészítsd ki az írásbeli kivonást! Melyik négyjegyű kódot kell beírni az ajándékraktár zárjába?",
     "correct": 7767,
     "accepted": [
       "7767"
     ],
     "explanation": "A fenyőfa értéke 7, a csengettyű értéke 6. Így az egyenlet: 77673 − 7167 = 70506. A négyjegyű kód tehát 7767.",
-    "reward": "🎄"
+    "reward": "🎄",
+    "verticalSubtraction": {
+      "top": [
+        "🌲",
+        "🌲",
+        "🔔",
+        "🌲",
+        "3"
+      ],
+      "bottom": [
+        "🌲",
+        "1",
+        "🔔",
+        "🌲"
+      ],
+      "result": [
+        "7",
+        "0",
+        "5",
+        "0",
+        "🔔"
+      ]
+    }
   },
   {
-    "title": "A futóverseny",
+    "title": "A hat papírháromszög",
     "type": "choice",
-    "question": "Egy versenyen megelőzöd a második helyezettet. Hányadik helyre kerülsz?",
+    "question": "Letettünk az asztalra hat darab egyforma, papírból kivágott szabályos háromszöget. Az elrendezés felülről nézve az ábrán látható képet mutatja.\n\nMelyik betűvel jelzett háromszöget tettük le sorrendben a harmadikként?",
+    "imageUrl": "./images/day20-haromszogek.svg",
+    "imageAlt": "Hat egymást fedő, egyforma szabályos papírháromszög felülnézeti ábrája; a látható részek A, B, C, D, E és F betűvel vannak jelölve.",
     "options": {
-      "A": "Első",
-      "B": "Második",
-      "C": "Harmadik",
-      "D": "Negyedik",
-      "E": "Nem dönthető el"
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E",
+      "F": "F"
     },
-    "correct": "B",
-    "explanation": "A második helyezett helyére kerülsz, tehát második leszel.",
-    "reward": "🏃"
+    "correct": "E",
+    "explanation": "A felülnézeti ábrán először az A, D és F jelű háromszög emelhető le; ezek egymáshoz viszonyított sorrendje nem számít. Ezután az E, majd a B, végül a C jelű háromszög következik.\n\nA lerakás sorrendje ennek a fordítottja: először C és B került az asztalra, harmadikként E, majd A, D és F (ezek utóbbi három sorrendje egymás között nem határozható meg).\n\nTehát a harmadikként letett háromszög az E jelű.",
+    "reward": "🔺"
   },
   {
     "title": "Számolj vissza!",
