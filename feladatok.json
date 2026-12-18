@@ -316,7 +316,7 @@
       "G",
       "F"
     ],
-    "explanation": "Az A csapat mindhárom elemző jóslatában szerepel, tehát mindhárman A győzelmét várták. Mivel H győzelmét senki sem várta, A ellenfele csak H lehet.\n\nA B csapat győzelmét az első és a harmadik elemző várta, míg a második nem. A három jóslatban a B-vel összepárosítható, egyszer szereplő csapatok közül E az, amelyik nem szerepel olyan jóslatban, amelyben B is szerepel. Ezért B ellenfele E.\n\nUgyanígy C ellenfele G, F ellenfele pedig D.\n\nA mérkőzések párosítása tehát: A–H, B–E, C–G és D–F.",
+    "explanation": "Egy mérkőzés két csapata nem szerepelhet ugyanannak az elemzőnek a győzteslistáján, hiszen az elemző csak az egyiküket várhatja győztesnek.\n\nA csapat mindhárom elemző listáján szerepel. Mivel H egyik listán sem szerepel, A ellenfele H.\n\nB lehetséges ellenfelei azok a csapatok, amelyek közül B-vel együtt egyik elemző sem jósolt győzelmet. D kiesik, mert az első elemző B-t és D-t is megnevezte. G is kiesik, mert a harmadik elemző B-t és G-t is megnevezte. Így B ellenfele E.\n\nC esetében D kiesik, mert az első elemző C-t és D-t is megnevezte; E pedig azért, mert a második elemző C-t és E-t is megnevezte. Ezért C ellenfele G.\n\nA megmaradó két csapat, D és F egymás ellen játszott.\n\nA mérkőzések párosítása: A–H, B–E, C–G és D–F.",
     "reward": "⚽"
   },
   {
