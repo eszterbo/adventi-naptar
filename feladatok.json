@@ -324,11 +324,16 @@
     "reward": "⭕"
   },
   {
-    "title": "Számjegyek összege",
-    "type": "number",
-    "question": "Mennyi az 1-től 20-ig terjedő egész számok számjegyeinek összege?",
-    "correct": 102,
-    "explanation": "Az 1–9 összege 45, a 10–19 számjegyeinek összege 1+2+…+9+10 = 55, a 20-é 2. Összesen 102.",
-    "reward": "🔟"
+    "title": "Karácsonyi titkos üzenet",
+    "type": "text",
+    "question": "A manók egy titkos karácsonyi üzenetet rejtettek el ebben a 6×6-os táblázatban.\n\nB  I  Y  N  O  S\nO  Ü  V  Í  K  C\nL  N  Á  K  T  Á\nD  N  N  O  E  R\nO  E  P  E  K  A\nG  S  Z  É  P  K\n\nA bal felső sarokból indulva haladj a táblázat betűin csigavonalban, az óramutató járásával ellentétes irányban!\n\nMi a karácsonyi üzenet?",
+    "correct": "Boldog szép karácsonyi ünnepeket kívánok",
+    "accepted": [
+      "Boldog, szép karácsonyi ünnepeket kívánok!!! <3",
+      "Boldog szép karácsonyi ünnepeket kívánok!!!",
+      "Boldog, szép karácsonyi ünnepeket kívánok"
+    ],
+    "explanation": "A bal felső sarokból indulva, az óramutató járásával ellentétes irányban kell végigmenni a táblázaton, mindig a külső réteg betűit olvasva, majd befelé haladva. A betűk összeolvasva ezt az üzenetet adják:\n\n„Boldog, szép karácsonyi ünnepeket kívánok!!!” ❤️",
+    "reward": "🎄"
   }
 ]
