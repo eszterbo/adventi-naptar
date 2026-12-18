@@ -18,6 +18,7 @@ footer{text-align:center;color:#c7d7dc;font:.8rem system-ui;padding:18px}.credit
 .choice-option{display:flex;align-items:center;gap:10px;background:#f1ead9;border:1px solid #d9c9a8;border-radius:9px;padding:10px 12px;margin:8px 0;font:1rem/1.4 system-ui;cursor:pointer}.choice-option input{width:18px;height:18px;accent-color:#285e56}.numeric-input{width:100%;max-width:260px;padding:12px;border:2px solid #b9aa8c;border-radius:9px;font:1.1rem system-ui;margin:8px 0 14px}.feedback{margin-top:12px;padding:10px;border-radius:9px;font:600 1rem system-ui}.feedback:empty{display:none}.feedback.wrong{background:#f8e4df;color:#8c2f22}.feedback.right{background:#e5f0e6;color:#245a3d}.reward{margin-top:14px;padding:14px;text-align:center;background:#e5f0e6;border-radius:12px;color:#245a3d;font:1rem system-ui}.reward-picture{font-size:4rem;margin:4px 0 8px}.reward p{font-size:.95rem;margin:8px 0 0}.solution-image{display:block;max-width:100%;max-height:360px;object-fit:contain;margin:12px auto;border-radius:10px}
 
 .letter-grid-after{white-space:pre-line;line-height:1.65;margin-top:16px}
+.solution-letter-grid{margin:14px auto 4px;text-align:center}.solution-letter-grid .letter-grid-title{margin-bottom:8px}
 .letter-grid-block{margin:14px auto 18px;max-width:100%;text-align:center}
 .letter-grid-title{font-weight:700;margin:0 0 8px;color:#34454a}
 .letter-grid{border-collapse:separate;border-spacing:3px;margin:0 auto}
@@ -181,7 +182,15 @@ function checkAnswer(event){
  }
  if(correct){
   $('feedback').textContent='Helyes válasz!';$('feedback').className='feedback right';
-  $('rewardPicture').textContent=activeTask.reward||'🎁';$('explanation').textContent=activeTask.explanation||'';const solutionImage=$('solutionImage');if(activeTask.solutionImageUrl){solutionImage.src=activeTask.solutionImageUrl;solutionImage.alt=activeTask.solutionImageAlt||'A megoldás ábrája';solutionImage.hidden=false;}else{solutionImage.removeAttribute('src');solutionImage.alt='';solutionImage.hidden=true;}$('reward').hidden=false;
+  $('rewardPicture').textContent=activeTask.reward||'🎁';$('explanation').textContent=activeTask.explanation||'';
+ document.querySelector('.solution-letter-grid')?.remove();
+ if(activeTask.solutionGrid){
+  const block=document.createElement('section');block.className='solution-letter-grid';
+  const title=document.createElement('div');title.className='letter-grid-title';title.textContent=activeTask.solutionGrid.label||'';block.appendChild(title);
+  const table=document.createElement('table');table.className='letter-grid';
+  activeTask.solutionGrid.cells.forEach(row=>{const tr=document.createElement('tr');row.forEach(letter=>{const td=document.createElement('td');td.textContent=letter;tr.appendChild(td);});table.appendChild(tr);});
+  block.appendChild(table);$('explanation').after(block);
+ }const solutionImage=$('solutionImage');if(activeTask.solutionImageUrl){solutionImage.src=activeTask.solutionImageUrl;solutionImage.alt=activeTask.solutionImageAlt||'A megoldás ábrája';solutionImage.hidden=false;}else{solutionImage.removeAttribute('src');solutionImage.alt='';solutionImage.hidden=true;}$('reward').hidden=false;
  } else {
   $('feedback').textContent='Ez most nem sikerült. Próbáld meg újra!';$('feedback').className='feedback wrong';
  }
