@@ -301,6 +301,16 @@
     "reward": "🦊"
   },
   {
+    "title": "Hópihe születésnapja",
+    "type": "number",
+    "question": "Hópihe, a Mikulás egyik manója decemberben ünnepli a születésnapját. Barátai egy különleges látványossággal lepték meg: drótból elkészítették a nevét az ábrán látható terv alapján, majd az egészet a csillagszórók bevonatául szolgáló anyaggal borították be.\n\nA terven látható négyzetrács 5 cm × 5 cm-es négyzetekből áll.\n\nA felirat meggyújtva ugyanúgy szikrázva ég, mint a csillagszórók. Az elágazásoknál a tűz minden irányban egyszerre és egyenletesen tovaterjed. A tűz terjedési sebessége másodpercenként 0,5 cm.\n\nA feliratot a H betű bal alsó szárának aljánál gyújtjuk meg (a piros pontnál).\n\nMennyi idő alatt ég le a teljes felirat? A választ másodpercben add meg!",
+    "imageUrl": "./images/day22_hopihe.svg",
+    "imageAlt": "A HÓPIHE név drótból kirakott, négyzetrácsos ábrája. A négyzetrács négyzeteinek oldala 5 cm; a gyújtás helyét piros pont jelöli a H betű bal alsó végén.",
+    "correct": 180,
+    "explanation": "A szikra az elágazásoknál minden irányban egyszerre terjed, ezért nem a drót teljes hosszát kell elosztani a sebességgel. Azt a legtávolabbi pontot kell megkeresni, amelyhez a gyújtási ponttól a drót mentén a leghosszabb út vezet.\n\nA piros ponttól a felirat legtávolabbi pontjaiig 18 rácsegységnyi dróthossz vezet. Egy rácsegység 5 cm, ezért a leghosszabb út: 18 × 5 = 90 cm.\n\nA terjedési sebesség 0,5 cm/s, így az égési idő: 90 ÷ 0,5 = 180 másodperc, azaz 3 perc.\n\nHelyes válasz: 180 másodperc.",
+    "reward": "❄️"
+  },
+  {
     "title": "A hétvégi mérkőzések",
     "type": "multiNumbers",
     "question": "Négy meccset játszottak a hétvégén. Három elemző nyilatkozott az általuk várt eredményekről.\n\nAz első elemző szerint az A, B, C és D csapatok fognak nyerni a négy meccsen.\n\nA második elemző úgy vélte, hogy az E, F, C és A csapatok győzedelmeskednek majd.\n\nA harmadik elemző a G, B, F és A csapatok győzelmét jósolta.\n\nSenki sem várta H győzelmét.\n\nMi volt a mérkőzések párosítása? Add meg, hogy az A, B, C és D csapatok kivel játszottak!",
@@ -318,21 +328,6 @@
     ],
     "explanation": "Egy mérkőzés két csapata nem szerepelhet ugyanannak az elemzőnek a győzteslistáján, hiszen az elemző csak az egyiküket várhatja győztesnek.\n\nA csapat mindhárom elemző listáján szerepel. Mivel H egyik listán sem szerepel, A ellenfele H.\n\nB lehetséges ellenfelei azok a csapatok, amelyek közül B-vel együtt egyik elemző sem jósolt győzelmet. D kiesik, mert az első elemző B-t és D-t is megnevezte. G is kiesik, mert a harmadik elemző B-t és G-t is megnevezte. Így B ellenfele E.\n\nC esetében D kiesik, mert az első elemző C-t és D-t is megnevezte; E pedig azért, mert a második elemző C-t és E-t is megnevezte. Ezért C ellenfele G.\n\nA megmaradó két csapat, D és F egymás ellen játszott.\n\nA mérkőzések párosítása: A–H, B–E, C–G és D–F.",
     "reward": "⚽"
-  },
-  {
-    "title": "A kör titka",
-    "type": "choice",
-    "question": "Egy kör sugara 4 cm. Mekkora a kerülete π segítségével?",
-    "options": {
-      "A": "4π cm",
-      "B": "6π cm",
-      "C": "8π cm",
-      "D": "12π cm",
-      "E": "16π cm"
-    },
-    "correct": "C",
-    "explanation": "A kör kerülete 2πr = 2π·4 = 8π cm.",
-    "reward": "⭕"
   },
   {
     "title": "Karácsonyi titkos üzenet",
