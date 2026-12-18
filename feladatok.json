@@ -301,14 +301,23 @@
     "reward": "🦊"
   },
   {
-    "title": "Hópihe születésnapja",
-    "type": "number",
-    "question": "Hópihe, a Mikulás egyik manója decemberben ünnepli a születésnapját. Barátai egy különleges látványossággal lepték meg: drótból elkészítették a nevét az ábrán látható terv alapján, majd az egészet a csillagszórók bevonatául szolgáló anyaggal borították be.\n\nA terven látható négyzetrács 5 cm × 5 cm-es négyzetekből áll.\n\nA felirat meggyújtva ugyanúgy szikrázva ég, mint a csillagszórók. Az elágazásoknál a tűz minden irányban egyszerre és egyenletesen tovaterjed. A tűz terjedési sebessége másodpercenként 0,5 cm.\n\nA feliratot a H betű bal alsó szárának aljánál gyújtjuk meg (a piros pontnál).\n\nMennyi idő alatt ég le a teljes felirat? A választ másodpercben add meg!",
-    "imageUrl": "./images/day22_hopihe.svg",
-    "imageAlt": "A HÓPIHE név drótból kirakott, négyzetrácsos ábrája. A négyzetrács négyzeteinek oldala 5 cm; a gyújtás helyét piros pont jelöli a H betű bal alsó végén.",
-    "correct": 180,
-    "explanation": "A szikra az elágazásoknál minden irányban egyszerre terjed, ezért nem a drót teljes hosszát kell elosztani a sebességgel. Azt a legtávolabbi pontot kell megkeresni, amelyhez a gyújtás helyétől a drót mentén a leghosszabb út vezet.\n\nA piros ponttól a felirat legtávolabbi pontjaiig (az E betű jobb felső és jobb alsó végéig) 18 rácsegységnyi dróthossz vezet.\n\nEgy rácsegység 5 cm, ezért a leghosszabb út: 18 × 5 = 90 cm.\n\nA terjedési sebesség 0,5 cm/s, így az égési idő: 90 ÷ 0,5 = 180 másodperc, azaz 3 perc.\n\nHelyes válasz: 180 másodperc.",
-    "reward": "❄️"
+    "title": "A hétvégi mérkőzések",
+    "type": "multiNumbers",
+    "question": "Négy meccset játszottak a hétvégén. Három elemző nyilatkozott az általuk várt eredményekről.\n\nAz első elemző szerint az A, B, C és D csapatok fognak nyerni a négy meccsen.\n\nA második elemző úgy vélte, hogy az E, F, C és A csapatok győzedelmeskednek majd.\n\nA harmadik elemző a G, B, F és A csapatok győzelmét jósolta.\n\nSenki sem várta H győzelmét.\n\nMi volt a mérkőzések párosítása? Add meg, hogy az A, B, C és D csapatok kivel játszottak!",
+    "answerLabels": [
+      "A csapat ellenfele:",
+      "B csapat ellenfele:",
+      "C csapat ellenfele:",
+      "D csapat ellenfele:"
+    ],
+    "correct": [
+      "H",
+      "E",
+      "G",
+      "F"
+    ],
+    "explanation": "Az A csapat mindhárom elemző jóslatában szerepel, tehát mindhárman A győzelmét várták. Mivel H győzelmét senki sem várta, A ellenfele csak H lehet.\n\nA B csapat győzelmét az első és a harmadik elemző várta, míg a második nem. A három jóslatban a B-vel összepárosítható, egyszer szereplő csapatok közül E az, amelyik nem szerepel olyan jóslatban, amelyben B is szerepel. Ezért B ellenfele E.\n\nUgyanígy C ellenfele G, F ellenfele pedig D.\n\nA mérkőzések párosítása tehát: A–H, B–E, C–G és D–F.",
+    "reward": "⚽"
   },
   {
     "title": "A kör titka",
