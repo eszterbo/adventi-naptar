@@ -151,6 +151,7 @@ function showTask(i){
  $('modal').classList.add('show');
 }
 function normalizeNumber(value){return String(value).trim().replace(/\s/g,'').replace(',', '.').replace(/°|cm²|cm³|cm/g,'').replace(/π/g,'pi').toLowerCase();}
+function normalizeTextAnswer(value){return String(value).toLocaleLowerCase('hu').replace(/[\\p{P}\\p{S}]/gu,' ').replace(/\\s+/g,' ').trim();}
 function checkAnswer(event){
  event.preventDefault(); if(!activeTask)return;
  let entered='';
@@ -177,8 +178,13 @@ function checkAnswer(event){
   const actual=entered.split('|').map(normalizeNumber);
   correct=actual.length===expected.length && actual.every((v,i)=>v===expected[i]);
  } else {
-  const accepted=[activeTask.correct,...(activeTask.accepted||[])].map(normalizeNumber);
-  correct=accepted.includes(normalizeNumber(entered));
+  if(activeTask.type==='text'){
+   const accepted=[activeTask.correct,...(activeTask.accepted||[])].map(normalizeTextAnswer);
+   correct=accepted.includes(normalizeTextAnswer(entered));
+  } else {
+   const accepted=[activeTask.correct,...(activeTask.accepted||[])].map(normalizeNumber);
+   correct=accepted.includes(normalizeNumber(entered));
+  }
  }
  if(correct){
   $('feedback').textContent='Helyes válasz!';$('feedback').className='feedback right';
