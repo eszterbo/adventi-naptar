@@ -242,9 +242,7 @@
       "7767"
     ],
     "explanation": "A fenyőfa értéke 7, a csengettyű értéke 6. Így az egyenlet: 77673 − 7167 = 70506. A négyjegyű kód tehát 7767.",
-    "reward": "🎄",
-    "imageUrl": "./images/mini-kod-19.svg",
-    "imageAlt": "Mini manó karácsonyi rejtvénye: a fenyőfa és a csengettyű számjegyeket jelöl az AABA3 − A1BA = 7050B műveletben."
+    "reward": "🎄"
   },
   {
     "title": "A futóverseny",
