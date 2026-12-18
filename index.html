@@ -16,6 +16,12 @@ main{max-width:1200px;margin:auto;padding:12px}.scene{position:relative;width:10
 footer{text-align:center;color:#c7d7dc;font:.8rem system-ui;padding:18px}.credit{display:inline-block;margin-top:6px;color:#aebfc5;font-size:.76rem}@media(max-width:600px){main{padding:5px}.scene{border-width:2px}.hotspot{width:7vw;height:7vw}}
 
 .choice-option{display:flex;align-items:center;gap:10px;background:#f1ead9;border:1px solid #d9c9a8;border-radius:9px;padding:10px 12px;margin:8px 0;font:1rem/1.4 system-ui;cursor:pointer}.choice-option input{width:18px;height:18px;accent-color:#285e56}.numeric-input{width:100%;max-width:260px;padding:12px;border:2px solid #b9aa8c;border-radius:9px;font:1.1rem system-ui;margin:8px 0 14px}.feedback{margin-top:12px;padding:10px;border-radius:9px;font:600 1rem system-ui}.feedback:empty{display:none}.feedback.wrong{background:#f8e4df;color:#8c2f22}.feedback.right{background:#e5f0e6;color:#245a3d}.reward{margin-top:14px;padding:14px;text-align:center;background:#e5f0e6;border-radius:12px;color:#245a3d;font:1rem system-ui}.reward-picture{font-size:4rem;margin:4px 0 8px}.reward p{font-size:.95rem;margin:8px 0 0}.solution-image{display:block;max-width:100%;max-height:360px;object-fit:contain;margin:12px auto;border-radius:10px}
+
+.letter-grid-block{margin:14px auto 18px;max-width:100%;text-align:center}
+.letter-grid-title{font-weight:700;margin:0 0 8px;color:#34454a}
+.letter-grid{border-collapse:separate;border-spacing:3px;margin:0 auto}
+.letter-grid td{width:38px;height:38px;min-width:38px;text-align:center;vertical-align:middle;border:1.5px solid #8a9b91;border-radius:5px;background:#fff;color:#20352c;font-weight:700;font-size:1.15rem}
+@media(max-width:420px){.letter-grid{border-spacing:2px}.letter-grid td{width:31px;height:31px;min-width:31px;font-size:1rem}}
 .written-subtraction{width:max-content;max-width:100%;margin:16px auto 18px;padding:12px 14px;background:#fff;border:1px solid #d8cdb5;border-radius:10px;color:#17252b;font:600 1.45rem/1.65 ui-monospace,Consolas,monospace}
 .subtraction-row{display:grid;grid-template-columns:2rem repeat(5,2.45rem);justify-content:center;align-items:center;text-align:center}
 .subtraction-row span{min-width:0}
@@ -81,6 +87,22 @@ function showTask(i){
  activeTask=tasks[i];
  $('taskTitle').textContent=`${i+1}. nap – ${activeTask.title}`;
  $('question').textContent=activeTask.question;
+ document.querySelectorAll('.letter-grid-block').forEach(el=>el.remove());
+ if(activeTask.letterGrids){
+  const host=document.createElement('div');host.className='letter-grids';
+  activeTask.letterGrids.forEach(grid=>{
+   const block=document.createElement('section');block.className='letter-grid-block';
+   const title=document.createElement('div');title.className='letter-grid-title';title.textContent=grid.label;block.appendChild(title);
+   const table=document.createElement('table');table.className='letter-grid';
+   grid.cells.forEach(row=>{
+    const tr=document.createElement('tr');
+    row.forEach(letter=>{const td=document.createElement('td');td.textContent=letter;tr.appendChild(td);});
+    table.appendChild(tr);
+   });
+   block.appendChild(table);host.appendChild(block);
+  });
+  $('question').after(host);
+ }
  document.querySelector('.written-subtraction')?.remove();
  if(activeTask.verticalSubtraction){
   const eq=document.createElement('div');eq.className='written-subtraction';eq.setAttribute('aria-label','Írásbeli kivonás');
