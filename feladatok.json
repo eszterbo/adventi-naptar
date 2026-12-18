@@ -373,6 +373,59 @@
       }
     ],
     "questionBeforeGrid": "A „Kicsi a bors, de erős” mondást titkosítjuk. Az ábrán látható módon, csigavonalban beírjuk egy 4×4-es táblázatba, majd soronként kiolvassuk, az eredetinek megfelelő szóhosszúságokra tagolva.\n\nKicsi a bors, de erős\n\nKedsi e srcr, őo siab.\n\nA táblázat:",
-    "questionAfterGrid": "A titkosítás szabályát megismerve fejtsd meg az alábbi üzenetet!\n\nBiynos, oüví kclnáktádn noeroepek agszépk!!! <3\n\nMi lehet az eredeti szöveg?"
+    "questionAfterGrid": "A titkosítás szabályát megismerve fejtsd meg az alábbi üzenetet!\n\nBiynos, oüví kclnáktádn noeroepek agszépk!!! <3\n\nMi lehet az eredeti szöveg?",
+    "solutionGrid": {
+      "label": "A megfejtéshez tartozó 6×6-os táblázat",
+      "cells": [
+        [
+          "B",
+          "I",
+          "Y",
+          "N",
+          "O",
+          "S"
+        ],
+        [
+          "O",
+          "Ü",
+          "V",
+          "Í",
+          "K",
+          "C"
+        ],
+        [
+          "L",
+          "N",
+          "Á",
+          "K",
+          "T",
+          "Á"
+        ],
+        [
+          "D",
+          "N",
+          "N",
+          "O",
+          "E",
+          "R"
+        ],
+        [
+          "O",
+          "E",
+          "P",
+          "E",
+          "K",
+          "A"
+        ],
+        [
+          "G",
+          "S",
+          "Z",
+          "É",
+          "P",
+          "K"
+        ]
+      ]
+    }
   }
 ]
