@@ -13,6 +13,7 @@
 <path d="M720 135 V315 M810 135 V315 M720 225 H810 M810 225 H900"/>
 <path d="M900 135 V315 M900 135 H990 M900 225 H990 M900 315 H990"/>
 </g>
+<path d="M810 225 H900" stroke="#143052" stroke-width="9" stroke-linecap="round"/>
 <circle cx="90" cy="315" r="11" fill="#c94a3c" stroke="#fff" stroke-width="3"/>
 <text x="90" y="375" font-family="Arial,sans-serif" font-size="20" fill="#59656e">A piros pont jelöli a gyújtás helyét.</text>
 </svg>
