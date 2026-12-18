@@ -328,7 +328,7 @@
   {
     "title": "Karácsonyi titkos üzenet",
     "type": "text",
-    "question": "A „Kicsi a bors, de erős” mondást titkosítjuk. Az ábrán látható módon, csigavonalban beírjuk egy 4×4-es táblázatba, majd soronként kiolvassuk, az eredetinek megfelelő szóhosszúságokra tagolva.\n\nKicsi a bors, de erős\n\nKedsi e srcr, őo siab.\n\nA táblázat:\n\nA titkosítás szabályát megismerve fejtsd meg az alábbi üzenetet! Készíts hozzá egy 6×6-os táblázatot, írd bele a betűket a példa szerint csigavonalban, majd olvasd ki soronként!\n\nBiynos, oüví kclnáktádn noeroepek agszépk!!! <3\n\nMi lehet az eredeti szöveg?",
+    "question": "A „Kicsi a bors, de erős” mondást titkosítjuk. Az ábrán látható módon, csigavonalban beírjuk egy 4×4-es táblázatba, majd soronként kiolvassuk, az eredetinek megfelelő szóhosszúságokra tagolva.\n\nKicsi a bors, de erős\n\nKedsi e srcr, őo siab.\n\nA táblázat:\n\nA titkosítás szabályát megismerve fejtsd meg az alábbi üzenetet!\n\nBiynos, oüví kclnáktádn noeroepek agszépk!!! <3\n\nMi lehet az eredeti szöveg?",
     "correct": "Boldog, szép karácsonyi ünnepeket kívánok!!! <3",
     "accepted": [
       "Boldog szép karácsonyi ünnepeket kívánok!!! <3",
@@ -339,7 +339,7 @@
     "reward": "🎄",
     "letterGrids": [
       {
-        "label": "Példa – 4×4-es táblázat",
+        "label": "",
         "cells": [
           [
             "K",
@@ -367,6 +367,8 @@
           ]
         ]
       }
-    ]
+    ],
+    "questionBeforeGrid": "A „Kicsi a bors, de erős” mondást titkosítjuk. Az ábrán látható módon, csigavonalban beírjuk egy 4×4-es táblázatba, majd soronként kiolvassuk, az eredetinek megfelelő szóhosszúságokra tagolva.\n\nKicsi a bors, de erős\n\nKedsi e srcr, őo siab.\n\nA táblázat:",
+    "questionAfterGrid": "A titkosítás szabályát megismerve fejtsd meg az alábbi üzenetet!\n\nBiynos, oüví kclnáktádn noeroepek agszépk!!! <3\n\nMi lehet az eredeti szöveg?"
   }
 ]
