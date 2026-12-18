@@ -285,12 +285,20 @@
     "reward": "🔺"
   },
   {
-    "title": "Számolj vissza!",
-    "type": "number",
-    "question": "Egy számot megszorzunk 3-mal, majd hozzáadunk 7-et. Az eredmény 40. Mi volt a szám?",
-    "correct": 11,
-    "explanation": "3x + 7 = 40, tehát 3x = 33 és x = 11.",
-    "reward": "🧮"
+    "title": "Igazmondók és hazudósok",
+    "type": "multiChoice",
+    "question": "Egy városban igazmondók és hazudósok élnek. Az igazmondók mindig igazat mondanak, a hazudósok mindig hazudnak. Aladár, Béla és Csaba ebben a városban élnek. Egyszer a következő beszélgetés zajlott le közöttük.\n\nAladár: Mi mindannyian hazudósok vagyunk.\n\nBéla: Csak te vagy a hazudós!\n\nCsaba: Mindketten hazudósok vagytok!\n\nJelöld be azokat, akik hazudósak! Ha nincs ilyen, hagyd üresen!",
+    "options": {
+      "A": "Aladár",
+      "B": "Béla",
+      "C": "Csaba"
+    },
+    "correct": [
+      "A",
+      "B"
+    ],
+    "explanation": "Aladár nem lehet igazmondó, mert akkor az állítása szerint ő maga is hazudós lenne. Tehát Aladár hazudós.\n\nBéla sem lehet igazmondó: ha igazat mondana, akkor csak Aladár lenne hazudós, Csaba pedig igazmondó lenne. Csaba állítása viszont ekkor hamis lenne, hiszen Béla nem hazudós. Ez ellentmondás, tehát Béla is hazudós.\n\nCsaba állítása így igaz: Aladár és Béla valóban mindketten hazudósok. Ezért Csaba igazmondó.\n\nA helyes jelölés: Aladár és Béla.",
+    "reward": "🦊"
   },
   {
     "title": "Karácsonyi sorrend",
