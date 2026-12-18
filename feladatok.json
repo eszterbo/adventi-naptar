@@ -301,12 +301,14 @@
     "reward": "🦊"
   },
   {
-    "title": "Karácsonyi sorrend",
+    "title": "Hópihe születésnapja",
     "type": "number",
-    "question": "Hány különböző sorrendben állhat sorba 4 különböző dísz egy polcon?",
-    "correct": 24,
-    "explanation": "4! = 4·3·2·1 = 24.",
-    "reward": "🎁"
+    "question": "Hópihe, a Mikulás egyik manója decemberben ünnepli a születésnapját. Barátai egy különleges látványossággal lepték meg: drótból elkészítették a nevét az ábrán látható terv alapján, majd az egészet a csillagszórók bevonatául szolgáló anyaggal borították be.\n\nA terven látható négyzetrács 5 cm × 5 cm-es négyzetekből áll.\n\nA felirat meggyújtva ugyanúgy szikrázva ég, mint a csillagszórók. Az elágazásoknál a tűz minden irányban egyszerre és egyenletesen tovaterjed. A tűz terjedési sebessége másodpercenként 0,5 cm.\n\nA feliratot a H betű bal alsó szárának aljánál gyújtjuk meg (a piros pontnál).\n\nMennyi idő alatt ég le a teljes felirat? A választ másodpercben add meg!",
+    "imageUrl": "./images/day22_hopihe.svg",
+    "imageAlt": "A HÓPIHE név drótból kirakott, négyzetrácsos ábrája. A négyzetrács négyzeteinek oldala 5 cm; a gyújtás helyét piros pont jelöli a H betű bal alsó végén.",
+    "correct": 180,
+    "explanation": "A szikra az elágazásoknál minden irányban egyszerre terjed, ezért nem a drót teljes hosszát kell elosztani a sebességgel. Azt a legtávolabbi pontot kell megkeresni, amelyhez a gyújtás helyétől a drót mentén a leghosszabb út vezet.\n\nA piros ponttól a felirat legtávolabbi pontjaiig (az E betű jobb felső és jobb alsó végéig) 18 rácsegységnyi dróthossz vezet.\n\nEgy rácsegység 5 cm, ezért a leghosszabb út: 18 × 5 = 90 cm.\n\nA terjedési sebesség 0,5 cm/s, így az égési idő: 90 ÷ 0,5 = 180 másodperc, azaz 3 perc.\n\nHelyes válasz: 180 másodperc.",
+    "reward": "❄️"
   },
   {
     "title": "A kör titka",
