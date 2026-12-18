@@ -144,7 +144,7 @@ function showTask(i){
   const count=activeTask.type==='twoNumbers'?2:activeTask.answerLabels.length;
   (activeTask.answerLabels||Array.from({length:count},(_,i)=>'Érték '+(i+1))).forEach((label,i)=>{
    const caption=document.createElement('label');caption.textContent=label;caption.style.display='block';caption.style.font='600 .95rem system-ui';caption.style.marginTop='8px';
-   const input=document.createElement('input');input.type='text';input.inputMode='numeric';input.autocomplete='off';input.id='numericAnswer'+i;input.className='numeric-input';input.placeholder='Írd ide a számot';input.setAttribute('aria-label',label);
+   const input=document.createElement('input');input.type='text';input.inputMode='numeric';input.autocomplete='off';input.id='numericAnswer'+i;input.className='numeric-input';input.placeholder=activeTask.title==='A hétvégi mérkőzések'?'Írd ide a betűt':'Írd ide a számot';input.setAttribute('aria-label',label);
    $('answerNumeric').append(caption,input);
   });
  } else { $('feedback').textContent='Ismeretlen feladattípus.'; }
