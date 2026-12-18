@@ -335,9 +335,9 @@
     "question": "A „Kicsi a bors, de erős” mondást titkosítjuk. Az ábrán látható módon, csigavonalban beírjuk egy 4×4-es táblázatba, majd soronként kiolvassuk, az eredetinek megfelelő szóhosszúságokra tagolva.\n\nKicsi a bors, de erős\n\nKedsi e srcr, őo siab.\n\nA táblázat:\n\nA titkosítás szabályát megismerve fejtsd meg az alábbi üzenetet!\n\nBiynos, oüví kclnáktádn noeroepek agszépk!!! <3\n\nMi lehet az eredeti szöveg?",
     "correct": "Boldog, szép karácsonyi ünnepeket kívánok!!! <3",
     "accepted": [
-      "Boldog szép karácsonyi ünnepeket kívánok!!! <3",
+      "Boldog szép karácsonyi ünnepeket kívánok",
       "Boldog, szép karácsonyi ünnepeket kívánok",
-      "Boldog szép karácsonyi ünnepeket kívánok"
+      "Boldog szép karácsonyi ünnepeket kívánok!!! <3"
     ],
     "explanation": "A példában a betűket a táblázatba csigavonalban írjuk be, a bal felső sarokból indulva lefelé, majd a külső kerület mentén haladva befelé. Ezután a táblázatot soronként olvassuk ki, és az eredeti szavak hosszának megfelelően tagoljuk.\n\nUgyanezt a szabályt alkalmazva a 6×6-os táblázat betűit a bal felső sarokból indulva, lefelé haladva, majd a külső réteg mentén befelé olvassuk. Az így kapott üzenet:\n\n„Boldog, szép karácsonyi ünnepeket kívánok!!! <3” ❤️",
     "reward": "🎄",
