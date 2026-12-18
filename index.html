@@ -86,8 +86,9 @@ function setupDoors(){
 function showTask(i){
  activeTask=tasks[i];
  $('taskTitle').textContent=`${i+1}. nap – ${activeTask.title}`;
- $('question').textContent=activeTask.question;
+ $('question').textContent=activeTask.questionBeforeGrid||activeTask.question;
  document.querySelectorAll('.letter-grid-block').forEach(el=>el.remove());
+ document.querySelector('.letter-grid-after')?.remove();
  if(activeTask.letterGrids){
   const host=document.createElement('div');host.className='letter-grids';
   activeTask.letterGrids.forEach(grid=>{
@@ -102,6 +103,9 @@ function showTask(i){
    block.appendChild(table);host.appendChild(block);
   });
   $('question').after(host);
+  if(activeTask.questionAfterGrid){
+   const after=document.createElement('div');after.className='letter-grid-after';after.textContent=activeTask.questionAfterGrid;host.after(after);
+  }
  }
  document.querySelector('.written-subtraction')?.remove();
  if(activeTask.verticalSubtraction){
