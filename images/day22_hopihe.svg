@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="575" viewBox="0 0 1170 575">
+<rect width="1170" height="575" fill="#fff"/>
+<g stroke="#d7edf3" stroke-width="2">
+<line x1="90" y1="45" x2="90" y2="480"/><line x1="180" y1="45" x2="180" y2="480"/><line x1="270" y1="45" x2="270" y2="480"/><line x1="360" y1="45" x2="360" y2="480"/><line x1="450" y1="45" x2="450" y2="480"/><line x1="540" y1="45" x2="540" y2="480"/><line x1="630" y1="45" x2="630" y2="480"/><line x1="720" y1="45" x2="720" y2="480"/><line x1="810" y1="45" x2="810" y2="480"/><line x1="900" y1="45" x2="900" y2="480"/><line x1="990" y1="45" x2="990" y2="480"/>
+<line x1="45" y1="45" x2="1125" y2="45"/><line x1="45" y1="135" x2="1125" y2="135"/><line x1="45" y1="225" x2="1125" y2="225"/><line x1="45" y1="315" x2="1125" y2="315"/><line x1="45" y1="405" x2="1125" y2="405"/>
+</g>
+<text x="90" y="38" font-family="Arial,sans-serif" font-size="30" fill="#193047">HÓPIHE – a manó drótból készült neve</text>
+<g fill="none" stroke="#143052" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M90 135 V315 M180 135 V315 M90 225 H180 M180 315 H270"/>
+<path d="M270 135 V315 M360 135 V315 M270 135 H360 M270 315 H360 M360 45 V135 M360 135 H450"/>
+<path d="M450 135 V315 M450 135 H630 M450 225 H540 M540 135 V225"/>
+<path d="M630 135 V315 M630 315 H720"/>
+<path d="M720 135 V315 M810 135 V315 M720 225 H810 M810 225 H900"/>
+<path d="M900 135 V315 M900 135 H990 M900 225 H990 M900 315 H990"/>
+</g>
+<circle cx="90" cy="315" r="11" fill="#c94a3c" stroke="#fff" stroke-width="3"/>
+<text x="90" y="375" font-family="Arial,sans-serif" font-size="20" fill="#59656e">A piros pont jelöli a gyújtás helyét.</text>
+</svg>
