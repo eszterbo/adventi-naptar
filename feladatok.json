@@ -281,7 +281,7 @@
       "F": "F"
     },
     "correct": "E",
-    "explanation": "A felülnézeti ábrán először az A, D és F jelű háromszög emelhető le; ezek egymáshoz viszonyított sorrendje nem számít. Ezután az E, majd a B, végül a C jelű háromszög következik.\n\nA lerakás sorrendje ennek a fordítottja: először C és B került az asztalra, harmadikként E, majd A, D és F (ezek utóbbi három sorrendje egymás között nem határozható meg).\n\nTehát a harmadikként letett háromszög az E jelű.",
+    "explanation": "A felülnézeti ábrán először az A, D és F jelű háromszög emelhető le. Ezután az E, majd a B, végül a C jelű háromszög következik.\n\nA lerakás sorrendje ennek a fordítottja: először C és B került az asztalra, harmadikként E, majd A, D és F. \n\nTehát a harmadikként letett háromszög az E jelű.",
     "reward": "🔺"
   },
   {
